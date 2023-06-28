@@ -1,3 +1,8 @@
+# Diagrams
+![https://www.cncf.io/wp-content/uploads/2022/07/k8s-operator.webp](https://www.cncf.io/wp-content/uploads/2022/07/k8s-operator.webp)
+
+![https://images.contentstack.io/v3/assets/blt300387d93dabf50e/blt23908721de556466/6299717ed0f3ca0f53e0a1e3/3Creating_Custom_Kubernetes_Operators_3.png](https://images.contentstack.io/v3/assets/blt300387d93dabf50e/blt23908721de556466/6299717ed0f3ca0f53e0a1e3/3Creating_Custom_Kubernetes_Operators_3.png)
+
 # **Definitions**
 
 **Resource** = aka kind, objects. This is a Kubernetes API endpoint that stores a collection of API objects of a certain kind. Example is a `pods` resource contains a collection of Pod objects. 
@@ -63,7 +68,3 @@ Operators is an automation meant to replace ‘human operators’.
     1. This was a great list of all the different groups of native Object in Kubernetes 
     2. https://medium.com/devops-mojo/kubernetes-objects-resources-overview-introduction-understanding-kubernetes-objects-24d7b47bb018
 
-# Diagrams
-![https://www.cncf.io/wp-content/uploads/2022/07/k8s-operator.webp](https://www.cncf.io/wp-content/uploads/2022/07/k8s-operator.webp)
-
-![https://images.contentstack.io/v3/assets/blt300387d93dabf50e/blt23908721de556466/6299717ed0f3ca0f53e0a1e3/3Creating_Custom_Kubernetes_Operators_3.png](https://images.contentstack.io/v3/assets/blt300387d93dabf50e/blt23908721de556466/6299717ed0f3ca0f53e0a1e3/3Creating_Custom_Kubernetes_Operators_3.png)
