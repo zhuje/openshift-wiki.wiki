@@ -48,11 +48,9 @@ Save the CustomResourceDefinition to `resourcedefinition.yaml`:
 
 ## Callouts
 
-Operators is an automation meant to replace ‘human operators’. 
+Operators are automations meant to replace ‘human operators’. 
 
-“In addition, **Operators actually allow for automatic implementation of typical Day-1 tasks** (installation, configuration, etc.) **and Day-2 tasks** (reconfiguration, upgrade, backup, failover, recovery, etc.), for a software running within the Kubernetes cluster, integrating natively with Kubernetes concepts and APIs.
-
-…In this way, the Operators **serve the purpose of automating the entire life cycle of the software they manage,** taking over the classic tasks to be done for day 1 and day 2 that, without automation, would have to be performed by one or more human operators.” [4]
+> “In addition, **Operators actually allow for automatic implementation of typical Day-1 tasks** (installation, configuration, etc.) **and Day-2 tasks** (reconfiguration, upgrade, backup, failover, recovery, etc.), for a software running within the Kubernetes cluster, integrating natively with Kubernetes concepts and APIs. …In this way, the Operators **serve the purpose of automating the entire life cycle of the software they manage,** taking over the classic tasks to be done for day 1 and day 2 that, without automation, would have to be performed by one or more human operators.” [4]
 
 # Sources 
 
