@@ -1,1 +1,0 @@
-[Creating Custom Kubernetes Operators](https://www.weave.works/blog/creating-custom-kubernetes-operators)
