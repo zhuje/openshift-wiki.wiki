@@ -5,8 +5,12 @@ To have an independent extension of the OpenShift Console Platform. It allows co
 [https://github.com/openshift/console/](https://github.com/openshift/console/)
 
 ### Plugin Template 
-Use this template as a base to create new plugins. 
+Use this template as a base to create new plugins. <br/>
 [https://github.com/openshift/console-plugin-template](https://github.com/openshift/console-plugin-template)
+
+### Dynamic plugin SDK 
+Provides the plugin API, types and utilities used by dynamic plugins at runtime. <br/>
+[https://github.com/openshift/dynamic-plugin-sdk](https://github.com/openshift/dynamic-plugin-sdk)
 
 ### OpenShift Observability UI Plugins 
 PM Contact | UXD Contact 
