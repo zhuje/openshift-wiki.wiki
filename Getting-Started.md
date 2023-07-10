@@ -7,7 +7,7 @@ https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your
 # E-Books 
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
 
-# BootCamp 
+# Products and Technology (PnT) BootCamp 
 [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
 # OpenShift Observability UI Plugins 
