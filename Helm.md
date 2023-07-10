@@ -1,9 +1,13 @@
 # Push Image to a Repository and Deploy the Image with Helm 
+Build and push an image to quay.io (RedHat's image repository) 
 
 ```
-# build and push an image to quay.io (RedHat's image repository) 
 $ podman build -t quay.io/jezhu/distributed-tracing-plugin:0.0.1 .
+```
+```
 $ podman run -it --rm -d -p 9001:80 quay.io/jezhu/distributed-tracing-plugin:0.0.1
+```
+```
 $ podman push quay.io/jezhu/distributed-tracing-plugin:0.0.1
 ```
 
