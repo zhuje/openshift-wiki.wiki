@@ -25,11 +25,19 @@ _Source:_ <br/>
 
 
 ### Sync Fork from Upstream 
-`git fetch upstream`
-`git checkout main`
-`git merge upstream/main`
-`git log` >> check latest commits in branch 
+```
+# get the latest commits from upstream repo 
+$ git fetch upstream
 
+# switch to 'main'/'master' branch 
+$ git checkout main
+
+# merge the latest upstream commits into your forked repo 
+$ git merge upstream/main
+
+# check the git logs to make sure you received the latest commits 
+$ git log
+```
 
 _Source_: <br/>
 [https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line)
