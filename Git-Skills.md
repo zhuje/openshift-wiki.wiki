@@ -47,5 +47,5 @@ _Source_: <br/>
 ```
 # any line that begins with a # (hashtag) is a comment 
 $ any line that begins with a $ (dollar-sign) is a Command Line Argument to be entered into a CLI command line interface (e.g., a terminal)
-$ <fooBar> any argument within <> (the greater and less than symbols) is supposed to be replace (e.g., $ open <fooFile>) 
+$ <fooBar> any argument within <> (the greater and less than symbols) is supposed to be replaced with something specific determined by the user (e.g., $ open <fooFile>, $ open dog_file.txt) 
 ```
