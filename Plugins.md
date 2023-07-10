@@ -16,9 +16,9 @@ Vanessa Martini | Foday Kargbo
 
 Dynamic Plugin | Associated Operator  | Eng Contact | git repo(Link) | wiki 
 -- | -- | -- | -- | --
-Logging | Loki | Gabriel Bernal  | https://github.com/openshift/logging-view-plugin 
-Monitoring | Thanos\Prometheus | Andrew Pickering |  https://github.com/openshift/monitoring-plugin 
-Tracing* | Jaeger | -- | https://github.com/zhuje/tracing-console-plugin 
+Logging | [Loki](https://github.com/openshift/loki) | Gabriel Bernal  | https://github.com/openshift/logging-view-plugin 
+Monitoring | [Cluster Monitoring Operator (Thanos\Prometheus)](https://github.com/openshift/cluster-monitoring-operator) | Andrew Pickering |  https://github.com/openshift/monitoring-plugin 
+Tracing* | [Jaeger](https://github.com/jaegertracing/jaeger-operator) | -- | https://github.com/zhuje/tracing-console-plugin 
 Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin)
 
 *plugin is still in progress 
