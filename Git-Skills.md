@@ -42,6 +42,8 @@ $ git log
 _Source_: <br/>
 [https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line)
 
+### GPG 
+[https://github.com/AICoE/workshop-intern-bootcamp-git](https://github.com/AICoE/workshop-intern-bootcamp-git)
 
 ### Code Notations
 ```
