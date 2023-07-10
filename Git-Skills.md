@@ -48,7 +48,7 @@ _Source_: <br/>
 ### Intern's Bootcamp
 [https://github.com/AICoE/workshop-intern-bootcamp-git](https://github.com/AICoE/workshop-intern-bootcamp-git)
 
-### Code Notations
+### General Code Notations (reading documentation) 
 ```
 # any line that begins with a # (hashtag) is a comment 
 $ any line that begins with a $ (dollar-sign) is a Command Line Argument to be entered into a CLI command line interface (e.g., a terminal)
