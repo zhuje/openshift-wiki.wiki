@@ -4,6 +4,12 @@ This is a collection of topics about Kubernetes and OpenShift
 # Onboarding -- Setting Up Your Accounts 
 https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your_accounts_openshift
 
+# E-Books 
+[https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
+
+# BootCamp 
+[https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
+
 # OpenShift Observability UI Plugins 
 PM Contact | UXD Contact 
 -- | -- 
@@ -18,5 +24,3 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 
 *plugin is still in progress 
 
-# E-Books 
-[https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
