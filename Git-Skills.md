@@ -45,6 +45,9 @@ _Source_: <br/>
 ### GPG 
 [https://github.com/AICoE/workshop-intern-bootcamp-git/blob/main/0-set-up.md#step-07-configure-commit-signature-with-github-if-not-already-configured](https://github.com/AICoE/workshop-intern-bootcamp-git/blob/main/0-set-up.md#step-07-configure-commit-signature-with-github-if-not-already-configured)
 
+### Interns Bootcamp
+[https://github.com/AICoE/workshop-intern-bootcamp-git](https://github.com/AICoE/workshop-intern-bootcamp-git)
+
 ### Code Notations
 ```
 # any line that begins with a # (hashtag) is a comment 
