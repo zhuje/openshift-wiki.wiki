@@ -5,14 +5,19 @@ To have an independent extension of the OpenShift Console Platform. It allows co
 [https://github.com/openshift/console/](https://github.com/openshift/console/)
 
 ### Plugin Template 
+Use this template as a base to create new plugins. 
 [https://github.com/openshift/console-plugin-template](https://github.com/openshift/console-plugin-template)
 
 ### OpenShift Observability UI Plugins 
+PM Contact | UXD Contact 
+-- | -- 
+Vanessa Martini | Foday Kargbo
 
-Dynamic Plugin | Associated Operator | PM contact | Eng Contact | UXD Contact | git repo(Link) | Plugin ID (for telemetry)
--- | -- | -- | -- | -- | -- | --
-Logging | Loki | Vanessa Martini | Gabriel Bernal | Foday Kargbo | https://github.com/openshift/logging-view-plugin | logging-view-plugin
-Monitoring | Thanos\Prometheus | Vanessa Martini | Andrew Pickering | Foday Kargbo | https://github.com/openshift/monitoring-plugin | monitoring-plugin
-Tracing* | Jaeger |  Vanessa Martini | -- | Foday Kargbo | https://github.com/zhuje/tracing-console-plugin | --
+Dynamic Plugin | Associated Operator  | Eng Contact | git repo(Link) | Plugin ID (for telemetry)
+-- | -- | -- | -- | -- | 
+Logging | Loki | Gabriel Bernal  | https://github.com/openshift/logging-view-plugin | logging-view-plugin
+Monitoring | Thanos\Prometheus | Andrew Pickering |  https://github.com/openshift/monitoring-plugin | monitoring-plugin
+Tracing* | Jaeger | -- | https://github.com/zhuje/tracing-console-plugin | --
+Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | 
 
 *plugin is still in progress 
