@@ -30,6 +30,9 @@ Use this template as a base to create new plugins. <br/>
 [https://github.com/openshift/console-plugin-template](https://github.com/openshift/console-plugin-template)
 
 # dashboard-console-plugin 
+<img width="1140" alt="Screenshot 2023-07-10 at 12 56 31 PM" src="https://github.com/zhuje/openshift-wiki/assets/59589720/3ed7c3c9-f0fa-435a-a72a-001140b02262">
+
+
 ```
 # Ports used 
 # pluginBackendPort  : 9001 
