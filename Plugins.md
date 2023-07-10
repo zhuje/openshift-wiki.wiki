@@ -1,4 +1,4 @@
-# Plugins
+# Plugins Overview 
 ### Why do we use plugins? 
 To have an independent extension of the OpenShift Console Platform. It allows code to be more modular and allows us to change/release code in a different cadence than the console. 
 
@@ -19,6 +19,15 @@ Tracing* | Jaeger | -- | https://github.com/zhuje/tracing-console-plugin
 Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | https://github.com/openshift/console-dashboards-plugin
 
 *plugin is still in progress 
+
+## Creating New Plugins 
+
+### Plugin Template 
+Use this template as a base to create new plugins. <br/>
+[https://github.com/openshift/console-plugin-template](https://github.com/openshift/console-plugin-template)
+
+
+
 
 ## Supplemental Information
 
