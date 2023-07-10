@@ -8,12 +8,22 @@ $ podman push quay.io/jezhu/distributed-tracing-plugin:0.0.1
 ```
 
 ```shell
-# deploy image using helm -- this will add your the distributed tracing plugin on top of the OpenShift-console 
+# deploy image using helm 
+# this will add your the distributed tracing plugin on top of the OpenShift-console 
 $ helm upgrade -i  distributed-tracing-plugin charts/distributed-tracing-plugin -n distributed-tracing-plugin --create-namespace --set plugin.image=quay.io/jezhu/distributed-tracing-plugin:0.0.1
 ```
 
+```
 # check name and status of current cluster on OCP oc-cli
-oc status 
+$ oc status 
+```
+
+```
+function test() {
+  console.log("This code will have a copy button to the right of it");
+}
+```
+
 
 # list all releases in helm on the current cluster 
 `$ helm ls --all-namespaces --all`
