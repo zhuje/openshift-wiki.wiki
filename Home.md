@@ -17,3 +17,6 @@ Tracing* | [Jaeger](https://github.com/jaegertracing/jaeger-operator) | -- | htt
 Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin)
 
 *plugin is still in progress 
+
+# E-Books 
+[https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
