@@ -38,6 +38,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 - Container Orchestration 
     - Openshift 
     - Kubernetes 
+    - Helm 
 - Container Technology 
     - Docker 
     - Podman 
