@@ -3,8 +3,11 @@
 To have an independent extension of the OpenShift Console Platform. It allows code to be more modular and allows us to change/release code in a different cadence than the console. 
 
 ### Plugin Template 
-Use this template as a base to create new plugins. <br/>
+**Use this template as a base to create new plugins.** <br/>
 [https://github.com/openshift/console-plugin-template](https://github.com/openshift/console-plugin-template)
+
+Create a new route 
+[https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute)
 
 ### OpenShift Observability UI Plugins 
 PM Contact | UXD Contact 
