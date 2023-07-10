@@ -17,7 +17,7 @@ upstream <original-repo-url> (fetch)
 upstream <original-repo-url> (push)
 ```
 
-3. Fetch latest commits from upstream repo 
+3. Fetch latest commits from upstream repo <br/>
 `$ git fetch upstream` 
 
 _Source:_ <br/>
