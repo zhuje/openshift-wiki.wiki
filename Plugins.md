@@ -13,11 +13,11 @@ PM Contact | UXD Contact
 -- | -- 
 Vanessa Martini | Foday Kargbo
 
-Dynamic Plugin | Associated Operator  | Eng Contact | git repo(Link) | Plugin ID (for telemetry)
--- | -- | -- | -- | -- | 
-Logging | Loki | Gabriel Bernal  | https://github.com/openshift/logging-view-plugin | logging-view-plugin
-Monitoring | Thanos\Prometheus | Andrew Pickering |  https://github.com/openshift/monitoring-plugin | monitoring-plugin
-Tracing* | Jaeger | -- | https://github.com/zhuje/tracing-console-plugin | --
-Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | 
+Dynamic Plugin | Associated Operator  | Eng Contact | git repo(Link) |
+-- | -- | -- | -- | 
+Logging | Loki | Gabriel Bernal  | https://github.com/openshift/logging-view-plugin 
+Monitoring | Thanos\Prometheus | Andrew Pickering |  https://github.com/openshift/monitoring-plugin 
+Tracing* | Jaeger | -- | https://github.com/zhuje/tracing-console-plugin 
+Dashboard | No Operator -- this allows custom dashboards | Gabriel Bernal | https://github.com/openshift/console-dashboards-plugin
 
 *plugin is still in progress 
