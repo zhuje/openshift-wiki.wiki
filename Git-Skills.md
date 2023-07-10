@@ -41,3 +41,11 @@ $ git log
 
 _Source_: <br/>
 [https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line)
+
+
+### Code Notations
+```
+# any line that begins with a # (hashtag) is a comment 
+$ any line that begins with a $ (dollar-sign) is a Command Line Argument to be entered into a CLI command line interface (e.g., a terminal)
+$ <fooBar> any argument within <> (the greater and less than symbols) is supposed to be replace (e.g., $ open <fooFile>) 
+```
