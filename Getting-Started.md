@@ -7,7 +7,9 @@ What to do in your first two months. <br/>
 
 # Tutorials 
 70% is doing, 20% is discussion, 10% is reading <br/>
-Reading and discussion get to to understand standard practices and defines a mental model. <br/>
+aims: 
+- understand standard industry practices
+- defines a mental model of how these technologies interact 
 
 ### Kubernetes 
 [https://kubebyexample.com/](https://kubebyexample.com/)
