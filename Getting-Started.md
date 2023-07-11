@@ -6,6 +6,9 @@ What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
 # Tutorials 
+70% is doing, 20% is discussion, 10% is reading <br/>
+Reading and discussion get to to understand standard practices and defines a mental model. <br/>
+
 ### Kubernetes 
 [https://kubebyexample.com/](https://kubebyexample.com/)
 ### OpenShift Developer's Sandbox 
