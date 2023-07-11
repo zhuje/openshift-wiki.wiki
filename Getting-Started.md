@@ -41,6 +41,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 - Visualization 
     - Typescript 
     - React 
+    - Patternfly (Red Hat components library)
     - Perses 
 - Container Orchestration 
     - Openshift 
