@@ -7,7 +7,8 @@ What to do in your first two months. <br/>
 
 # Tutorials 
 70% is doing, 20% is discussion, 10% is reading <br/>
-aims: 
+
+goals: 
 - understand standard industry practices
 - defines a mental model of how these technologies interact 
 
