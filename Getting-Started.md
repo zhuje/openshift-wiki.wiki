@@ -1,8 +1,12 @@
 # About 
 This is a collection of topics about Kubernetes and OpenShift 
 
-# Onboarding -- Setting Up Your Accounts 
+# Onboarding 
+## Setting Up Your Accounts 
 https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your_accounts_openshift
+## OpenShift Observability Onboarding Guide 
+What to do in your first two months. 
+[https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
 # E-Books 
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
