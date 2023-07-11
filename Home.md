@@ -1,1 +1,1 @@
-Welcome to the openshift-wiki wiki!
+This wiki holds information about OpenShift/Kubernetes with specific references to the OpenShift Observability UI team.
