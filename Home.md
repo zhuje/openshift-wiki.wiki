@@ -29,7 +29,6 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 - Container Technology 
     - Docker 
     - Podman 
-- CommandLine for OpenShift (oc) 
 
 
 
