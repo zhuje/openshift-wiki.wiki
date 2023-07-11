@@ -1,6 +1,8 @@
 # Spinning up a Cluster with Slack > Cluster Bot
-The Cluster Bot is a way to spin up a temporary cluster that last ~1 1/2 hours. <br/>
-Use Cluster Bot when you want to address an issue in a specific PR, OpenShift version, or platform. <br/>
+Use Cluster Bot when you want to address an issue in a specific PR, OpenShift version, or platform. The main benefit is that the bot can configure specific parameters on your behalf. <br/>
+The Cluster Bot is a way to spin up a temporary cluster that lives for ~1 1/2 hours. <br/>
+The cluster will take about ~30 minutes to spin up. It is flaky and will fail to spin up a cluster sometimes, re-try the command. 
+
 1. Sign into your Internal Red Hat account on Slack 
 2. Add the `Cluster Bot`app 
 3. In the text box ask Cluster Bot to spin up your cluster. The template command is : <br/>
