@@ -8,23 +8,23 @@ What to do in your first two months. <br/>
 # Tutorials 
 70% is doing, 20% is discussion, 10% is reading <br/>
 
-goals: 
+Goals: 
 - understand standard industry practices
 - defines a mental model of how these technologies interact 
 
 ### Kubernetes 
-[https://kubebyexample.com/](https://kubebyexample.com/)
+- [https://kubebyexample.com/](https://kubebyexample.com/)
 ### OpenShift Developer's Sandbox 
-[https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
+- [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
 ### RedHat Products and Technology (PnT) BootCamp 
 [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
 ### React 
 **React 101** <br/> 
-[https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)<br/> 
-**React Advanced** <br/> 
-[https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)<br/> 
+- [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)<br/> 
+**React Advanced** <br/> <br/>
+- [https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)<br/> 
 
 # E-Books 
 ### Red Hat Free Ebooks 
