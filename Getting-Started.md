@@ -14,11 +14,11 @@ What to do in your first two months. <br/>
 ### OpenShift Developer's Sandbox 
 [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
+### RedHat Products and Technology (PnT) BootCamp 
+[https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
+
 # E-Books 
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
-
-# Products and Technology (PnT) BootCamp 
-[https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
 # OpenShift Observability UI Plugins 
 PM Contact | UXD Contact 
