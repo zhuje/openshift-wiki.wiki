@@ -8,6 +8,12 @@ https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your
 What to do in your first two months. 
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
+# Tutorials 
+### Kubernetes 
+[https://kubebyexample.com/](https://kubebyexample.com/)
+### OpenShift Developer's Sandbox 
+[https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
+
 # E-Books 
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
 
