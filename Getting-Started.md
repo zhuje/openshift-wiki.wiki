@@ -28,12 +28,13 @@ goals:
 
 # E-Books 
 ### Red Hat Free Ebooks 
+[https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
+
 - OpenShift for Developers 
-- Reliability Nightmnares 
+- Reliability Nightmares 
 - Kubernetes Operators 
 - Kubernetes Patterns 
 
-[https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
 ### Google's SRE (site reliability engineer -- describes use cases for observability) 
 [https://sre.google/books/](https://sre.google/books/)
 
