@@ -15,7 +15,15 @@ What to do in your first two months. <br/>
 [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
 # E-Books 
+### Red Hat Free Ebooks 
+- OpenShift for Developers 
+- Reliability Nightmnares 
+- Kubernetes Operators 
+- Kubernetes Patterns 
+
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
+### Google's SRE (site reliability engineer -- describes use cases for observability) 
+[https://sre.google/books/](https://sre.google/books/)
 
 # Repositories 
 ### OpenShift Observability UI Plugins 
