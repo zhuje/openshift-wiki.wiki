@@ -14,6 +14,7 @@ Goals:
 
 ### Kubernetes 
 - [https://kubebyexample.com/](https://kubebyexample.com/)
+
 ### OpenShift Developer's Sandbox 
 - [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
