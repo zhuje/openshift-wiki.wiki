@@ -22,8 +22,8 @@ Goals:
 
 ### React 
 **React 101** <br/> 
-- [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)<br/> 
-**React Advanced** <br/> <br/>
+- [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)<br/> <br/>
+**React Advanced** <br/> 
 - [https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)<br/> 
 
 # E-Books 
