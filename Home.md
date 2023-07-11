@@ -10,3 +10,26 @@ Tracing* | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https:/
 Dashboard | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin)
 
 *plugin is still in progress 
+
+# Topics to know for OpenShift Observability UI 
+- Monitoring 
+    - Prometheus, Thanos 
+- Logging 
+     - Loki 
+- Tracing 
+    - Jaeger 
+- Visualization 
+    - Typescript 
+    - React 
+    - Perses 
+- Container Orchestration 
+    - Openshift 
+    - Kubernetes 
+    - Helm 
+- Container Technology 
+    - Docker 
+    - Podman 
+- CommandLine for OpenShift (oc) 
+
+
+
