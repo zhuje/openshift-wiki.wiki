@@ -17,15 +17,19 @@ What to do in your first two months. <br/>
 # E-Books 
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
 
-# OpenShift Observability UI Plugins 
+# Repositories 
+### OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki 
 -- | -- | -- | -- 
 Logging | [Loki](https://github.com/openshift/loki) | https://github.com/openshift/logging-view-plugin 
 Monitoring | [Cluster Monitoring Operator (Thanos\Prometheus)](https://github.com/openshift/cluster-monitoring-operator) |   https://github.com/openshift/monitoring-plugin 
 Tracing* | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https://github.com/zhuje/tracing-console-plugin 
 Dashboard | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin)
-
 *plugin is still in progress 
+
+### OpenShift Console 
+[https://github.com/openshift/console](https://github.com/openshift/console)
+
 
 # Topics to know for OpenShift Observability UI 
 - Monitoring 
