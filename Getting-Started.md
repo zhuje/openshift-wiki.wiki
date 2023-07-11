@@ -18,10 +18,6 @@ What to do in your first two months. <br/>
 [https://developers.redhat.com/e-books](https://developers.redhat.com/e-books)
 
 # OpenShift Observability UI Plugins 
-PM Contact | UXD Contact 
--- | -- 
-Vanessa Martini | Foday Kargbo
-
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki 
 -- | -- | -- | -- 
 Logging | [Loki](https://github.com/openshift/loki) | https://github.com/openshift/logging-view-plugin 
