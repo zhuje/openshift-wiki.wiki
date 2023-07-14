@@ -20,6 +20,12 @@ $ kubectl create deployment kubernetes-bootcamp --image=gcr.io/google-samples/ku
 
 # Check it's deployed
 $ kubectl get deployments
+
+# create a service at port :8080 on this deployment 
+$ kubectl expose deployment/kubernetes-bootcamp --type="NodePort" --port 8080
+
+# check the service is created 
+$ kubect get service 
 ```
 ### Scale out your Deployment 
 ```
@@ -35,11 +41,29 @@ $ kubectl get pods -o wide
 # Check the Deployment event log to ensure these replicas were created (there should be 4 Pods with different IP addresses)
 $ kubectl describe deployments/kubernetes-bootcamp
 
+# scale down 
+$ kubectl scale deployments/kubernetes-bootcamp --replicas=2
+
+
+
 ```
-<img width="970" alt="Screenshot 2023-07-14 at 2 55 43 PM" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bb15281d-95f1-4712-8705-20abf823bae7">
+### Check LoadBalancing 
+<img width="643" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/4c7ef814-1a5d-4cc5-816f-3ab259f9a74a">
+
+```
+# describe the service to get more information on the exact endpoints for the replicas 
+$ kubectl describe services/kubernetes-bootcamp
+
+
+# create an environmental variable to
+$ export NODE_PORT="$(kubectl get services/kubernetes-bootcamp -o go-template='{{(index .spec.ports 0).nodePort}}')" 
+
+# curl 
+$ curl http://"$(minikube ip):$NODE_PORT"
 
 
 
+```
 
 **Source:**
 [https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/](https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/)
