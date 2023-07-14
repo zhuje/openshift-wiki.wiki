@@ -31,9 +31,9 @@ $ kubectl get pods -o wide
 # Check the Deployment event log to ensure these replicas were created (there should be 4 Pods with different IP addresses)
 $ kubectl describe deployments/kubernetes-bootcamp
 
-
-
 ```
+<img width="970" alt="Screenshot 2023-07-14 at 2 55 43 PM" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bb15281d-95f1-4712-8705-20abf823bae7">
+
 
 
 
