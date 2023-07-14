@@ -60,9 +60,6 @@ $ export NODE_PORT="$(kubectl get services/kubernetes-bootcamp -o go-template='{
 
 # curl 
 $ curl http://"$(minikube ip):$NODE_PORT"
-
-
-
 ```
 
 **Source:**
