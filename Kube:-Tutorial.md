@@ -76,6 +76,31 @@ $ curl http://"$(minikube ip):$NODE_PORT"
 
 <img width="548" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bbbfa9c1-ef3c-401c-b3ba-41a0192c1cb9">
 
+### Update the version of the app 
+```
+# set image deployment/<your-deployment> <your-container-name>=<your-new-image:tag>
+$ kubectl set image deployments/kubernetes-bootcamp kubernetes-bootcamp=jocatalin/kubernetes-bootcamp:v2
+```
+
+### Verify Updates 
+```
+# check if a new pod is being created and if the old one is being terminated 
+$ get pods 
+
+# check rollout status
+$ kubectl rollout status deployments/kubernetes-bootcamp
+
+# check the current image version on the app (Containers > Container-Name > Image )  
+$ kubectl describe pods
+```
+
+### Undo Rollout 
+```
+# undo rollout will revert back to last image 
+$ kubectl rollout undo deployments/kubernetes-bootcamp
+
+# verify with the steps above 
+```
 
 **Source:** https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/
  
