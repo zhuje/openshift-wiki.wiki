@@ -65,3 +65,10 @@ $ curl http://"$(minikube ip):$NODE_PORT"
 
 **Source:**
 [https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/](https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/)
+
+## Rolling Updates 
+**"Rolling Updates"** are performed by Kubernetes to ensure high availability, meaning the application is almost always available with no downtime. Users expect your applications to be accessible invariably. But how can developers upgrade or roll back versions if users also need constant access? Developers can stop the application, update it, then restart/deploy. If we want to give the user access continuously, we need to do 'rolling updates.' While the user is accessing Node1,  we allocate another node (Node2) to update. Once Node2 finishes creating a new Pod with our updates, we can redirect all incoming traffic to Node2 instead of Node1. Then we can delete Node1 (which contains the older version of our application).
+
+<img width="548" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bbbfa9c1-ef3c-401c-b3ba-41a0192c1cb9">
+![https://d33wubrfki0l68.cloudfront.net/9b57c000ea41aca21842da9e1d596cf22f1b9561/91786/docs/tutorials/kubernetes-basics/public/images/module_06_rollingupdates3.svg](https://d33wubrfki0l68.cloudfront.net/9b57c000ea41aca21842da9e1d596cf22f1b9561/91786/docs/tutorials/kubernetes-basics/public/images/module_06_rollingupdates3.svg)
+ 
