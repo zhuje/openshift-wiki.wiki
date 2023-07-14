@@ -43,13 +43,12 @@ $ kubectl describe deployments/kubernetes-bootcamp
 
 # scale down 
 $ kubectl scale deployments/kubernetes-bootcamp --replicas=2
-
-
-
 ```
-### Check LoadBalancing 
-<img width="643" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/4c7ef814-1a5d-4cc5-816f-3ab259f9a74a">
+<img width="970" alt="Screenshot 2023-07-14 at 2 55 43 PM" src="https://github.com/zhuje/openshift-wiki/assets/59589720/b5ce85e4-1705-4293-8717-8ed78b4f2e83">
 
+
+
+### Check LoadBalancing 
 ```
 # describe the service to get more information on the exact endpoints for the replicas 
 $ kubectl describe services/kubernetes-bootcamp
@@ -61,6 +60,8 @@ $ export NODE_PORT="$(kubectl get services/kubernetes-bootcamp -o go-template='{
 # curl 
 $ curl http://"$(minikube ip):$NODE_PORT"
 ```
+<img width="643" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/4c7ef814-1a5d-4cc5-816f-3ab259f9a74a">
+
 
 **Source:**
 [https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/](https://kubernetes.io/docs/tutorials/kubernetes-basics/scale/scale-intro/)
