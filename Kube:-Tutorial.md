@@ -11,6 +11,7 @@ The purpose of this is to distribute the workload to multiple Nodes. The Kuberne
 ```
 # start minikube 
 $ minikube start
+
 # optional run web server for dashboard 
 $ minikube dashboard
 
