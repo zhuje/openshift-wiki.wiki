@@ -14,6 +14,7 @@ By default (if we're not using *dereferencing and &pointers)
 - Primitive types are pass-by-value 
 - Arrays, Slice, Maps are pass-by-reference 
 - Structs are pass-by-value 
+<br/>
 **Source**: https://david-yappeter.medium.com/golang-pass-by-value-vs-pass-by-reference-e48aac8b2716
 
 ### Operators 
@@ -37,5 +38,53 @@ func main(){
      
     // now a = 1 
 }
+```
 
+## Arrays, Slices, Maps 
+```
+func MapFunc(val map[string]interface{}) {
+	val["this is a new value"] = 100
+}
+
+func main() {
+	// Slices
+	var arrInt []int = []int{1, 2, 3, 4, 5}
+	var sliceInt = arrInt[3:]
+	sliceInt[0] = 10
+        // arrInt = {1, 2, 3, 10, 5}
+        // sliceInt = {10,5}
+
+	// MAP
+	var emptyMap = make(map[string]interface{})
+	MapFunc(emptyMap)
+        // emptyMap = map[this is a new value:100]
+}
+
+```
+
+
+
+## Struct 
+```
+type StructVal struct {
+   IntVal: int 
+} 
+
+func (s StructVal) AddPtr() {
+	s.IntVal++
+}
+
+
+func (s *StructVal) AddPtr() {
+	s.IntVal++
+}
+
+func main(){
+    init := StructVal{
+       IntVal: 0 
+    } 
+
+    init.Add() // init = 0 
+    init.AddPtr() // init = 1 
+}
 ```
