@@ -1,4 +1,5 @@
 # Cloud Basics 
+**Source**: [https://www.cloudflare.com/learning/cloud/what-is-the-cloud/](https://www.cloudflare.com/learning/cloud/what-is-the-cloud/)
 ## Cloud Storage 
 ### Block Storage 
 When do you want to use block storage? 
