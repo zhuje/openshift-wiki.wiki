@@ -14,4 +14,6 @@ If you are working on the monitoring-plugin codebase:
 
 In either case, the console will then be running locally at http://localhost:9000/
 For our team, the first method is normally better because compile times are much faster.
-For the console team, currently the second method is the most convenient. It would be good to streamline this, but not sure how best to do that.
+For the console team, currently the second method is the most convenient. It would be good to streamline this, but not sure how best to do that.<br/>
+
+Alternatively, use a docker image of the monitoring plugin and point the bridge there. 
