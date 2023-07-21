@@ -1,11 +1,12 @@
+### Test the Console Monitoring Pages Locally
 I experimented a bit more and discussed more on that other thread. To summarize, currently we have two ways to test the console monitoring pages locally.
 If you are working on the monitoring-plugin codebase:
 1. `cd` to monitoring-plugin root dir
 2. Run `yarn start` in one terminal
 3. Start docker
 4. Run `yarn start-console` in a second terminal
-<br/>
-If you are working on the console codebase:
+
+### If you are working on the console codebase:
 1. `cd` to monitoring-plugin root dir
 2. Run yarn start in one terminal
 3. `cd` to console root dir
