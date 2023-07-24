@@ -33,7 +33,7 @@ Chapter 8 Sampling<br/>
     - trace points: events with relevant data (e.g. url of the http request, or sql statement of a query)
     - causality references: reference points to prior events 
 
-**JZ summary**
+**JZ summary**<br/>
 The architecture of applications is moving towards distributed systems (e.g. microservices). And reciprocally, we need a way to debug in distributed systems because traditional debugging tools, such as metrics and logging, are created for monolith applications.<br/>
 
 Colloquially monitoring and observability are used interchangeably, but there is a technical difference. Monitoring requires predefined performance indicators and should be automated. While observability has not predefined performance indicator and needs a human operator. Monitoring is typically used for metrics collection and alerting; an alert is triggered when a performance indicator is met, like a 1s latency or 100 error counts. These preset values alert us to indicate abnormal behavior in our system. In comparison, observability needs a human operator to ask questions that weren't defined proactively.<br/>
