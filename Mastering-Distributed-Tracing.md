@@ -40,7 +40,7 @@ The architecture of applications is moving towards distributed systems (e.g. mic
 _Monitoring vs. Observability_<br/>
 Colloquially monitoring and observability are used interchangeably, but there is a technical difference. Monitoring requires predefined performance indicators and should be automated. While observability doesn't have predefined performance indicators and needs a human operator. Monitoring is typically used for metrics collection and alerting; an alert is triggered when a performance indicator is met, like a 1s latency or 100 error counts. These preset values alert us to indicate abnormal behavior in our system. In comparison, observability needs a human operator to ask questions when encountering abnormal behavior we haven't seen before. <br/>
 
-_What is Distributed Tracing_<br/>
-Distributed Tracing, compared to traditional monitoring/observability tools like metrics and logging, allows a macro-view into a system. It allows for a request to be followed from end to end, from component to component.<br/>
+_Distributed Tracing is End to End Observability_<br/>
+Distributed Tracing, compared to traditional monitoring/observability tools like metrics and logging, allows a macro-view into a system. It allows a request to be followed from end to end, from component to component. It allow us to establish causal relationships between components and sniff out failures or inefficiencies in our system.<br/>
 
 # Chapter 3 Distributed Tracing Fundamentals 
