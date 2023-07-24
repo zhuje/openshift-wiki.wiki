@@ -12,8 +12,27 @@ Chapter 7 Service Mesh<br/>
 Chapter 8 Sampling<br/>
 
 # Chapter 1 Why Distributed Tracing 
+
+**Why do we need Distributed Tracing**
 > "Modern, internet-scale, cloud-native applications are very complex distributed systems. Building them is hard, and debugging them is even harder. The growing popularity of microservices and function-as-service only exacerbates the problem..." (p3)
 
 > "Traditional monitoring tools were designed for monolith systems, observing the health and behavior of a single application instance. They may be able to tell us a story about that single instance, but they know almost nothing about the distributed transaction that passed through it. These tools [metrics and logging] _lack the context_ of the request." (p11)
+
+> As soon as we start building a distributed system, traditional monitoring tools begin struggling with providing observability for the whole system, because they were designed to observer a single component, such as a program, a server, or a network switch. The story of a single component may no doubt be very interesting, but it tells us very little about the story of a request that touches many of those components. We need to know what happens to the request in all of them, en-to-end, we want to understand why a system is behaving pathologically. In other words, we first want a _macro view_. (p13)
+
+**What is 'Observability'**
+> The term "observability" in control theory states that the system is observable if the internal states of the system and, accordingly, its behavior, can be determined by only looking at its inputs and outputs...Metrics, logs, and traces can all be used as a means to extract those signals from the application. We can then reserve the term "observability" for situations when we have a human operator proactively asking questions that were not predefined. (p7)
+
+**What is Monitoring** 
+> "Monitoring does not require a human operator; it can and should be fully automated...[It] is better thought of as the process of observing certain a priori defined performance indicators of our software system, such as those measuring an import on the end user experience, like latency or error counts, and using their values to alert us when these signals indicate an abnormal behavior of the system...Traditionally the term monitoring was used to describe metrics collection and alerting. 
+
+**What details are captured in each 'trace'**
+- A _trace_ is "a graph of events and causal edges between them". Visualization of traces includes _Gantt charts_. 
+- Trace is composed of : 
+    - contextual metadata: metadata is passed throughout the request (e.g. metadata is passed from one component to another over a network)
+    - trace points: events with relevant data (e.g. url of the http request, or sql statement of a query)
+    - causality references: reference points to prior events 
+
+The architecture of applications is moving towards distributed systems. And reciprocally, we need a way to debug in distributed systems because traditional debugging tools, such as metrics and logging, are created for monolith applications.  
 
 # Chapter 3 Distributed Tracing Fundamentals 
