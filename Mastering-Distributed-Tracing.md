@@ -75,3 +75,5 @@ JZ Notes: This chapter provides a framework for distributed tracing. It gives an
 5.  **Trace Reconstruction**: The execution identifier allows us to reconstruct the execution flow. 
 6.  **Data Mining**: The execution identifier also allows for further data analysis like data mining. 
 7.  **Presentation/Visualization**: Once the trace is reconstructed or aggregated for a particular query, we can visualize this data. For example, Gantt charts. 
+
+[TODO -- insert Figure 3.4 Anatomy of distributed tracing, from p66]
