@@ -1,15 +1,25 @@
 # Table of Contents 
 Mastering Distributed Tracing by Yuri Shkuro, 2019 edition<br/>
 **Introduction**<br/>
-Chapter 1 Why Distributed Tracing<br/>
-Chapter 2 HodRod (tutorial)<br/>
-Chapter 3 Distributed Tracing Fundamentals<br/>
+- [x] Chapter 1 Why Distributed Tracing<br/>
+- [x] Chapter 2 HodRod (tutorial)<br/>
+- [x] Chapter 3 Distributed Tracing Fundamentals<br/>
 **Data Gathering Problems**<br/>
-Chapter 4 Instrumenting OpenTracing(now merged with OpenTelemetry)(tutorial)<br/>
-Chapter 5 Instrumenting Async Applications (tutorial)<br/>
-Chapter 6 Tracing Standards and Ecosystems<br/>
-Chapter 7 Service Mesh<br/>
-Chapter 8 Sampling<br/>
+- [x] Chapter 4 Instrumenting OpenTracing(now merged with OpenTelemetry)(*skip)<br/>
+- [x] Chapter 5 Instrumenting Async Applications (*skip)<br/>
+- [ ] Chapter 6 Tracing Standards and Ecosystems<br/>
+- [ ] Chapter 7 Service Mesh<br/>
+- [ ] Chapter 8 Sampling<br/>
+**Getting Value from Tracing** 
+- [ ] Chapter 9 Turning the Lights On 
+- [ ] Chapter 10 Distributed Context Propagation 
+- [ ] Chapter 11 Integration with Metrics and Logs 
+- [ ] Chapter 12 Gathering Insights with Data Mining
+**Deploying and Operating Tracing Infrastructure**
+- [ ] Chapter 13 Implementing Tracing in Large Organizations 
+- [ ] Chapter 14 Under the Hood of Distributed Tracing Systems 
+
+
 
 # Chapter 1 Why Distributed Tracing 
 
