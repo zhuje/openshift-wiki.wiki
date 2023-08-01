@@ -59,3 +59,7 @@ Distributed Tracing, compared to traditional monitoring/observability tools like
 2) the profiling data is collected in a central location, correlated to a specific execution (request), arranged in the causality order, and combined into a trace that can be visualized or further analyzed" (p63)
 
 > "...identify causally-related activities, is arguably the most distinctive feature of distributed tracing" (p63)
+
+## Metadata Propagation 
+> "The **global execution identifier** needs to be passed along the execution flow. This is achieved via a process known as **metadata propagation** or **distributed context propagation**." (p64)
+> "The key disadvantage of metadata propagation-based tracing is the expectation of a white-box system whose components can be modified accordingly" (p65) 
