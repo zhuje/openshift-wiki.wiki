@@ -54,3 +54,7 @@ _Distributed Tracing is End to End Observability_<br/>
 Distributed Tracing, compared to traditional monitoring/observability tools like metrics and logging, allows a macro-view into a system. It allows a request to be followed from end to end, from component to component. It allow us to establish causal relationships between components and sniff out failures or inefficiencies in our system.<br/>
 
 # Chapter 3 Distributed Tracing Fundamentals 
+> The basic concepts of distributed tracing appears to be very straightforward: 
+- instrumentation is inserted into chosen points of the program's code (tracepoints) and produces profiling data when executed 
+- the profiling data is collected in a central location, correlated to a specific execution (request), arranged in the causality order, and combined into a trace that can be visualized or further analyzed (p63)
+> "...identify causally-related activities, is arguably the most distinctive feature of distributed tracing (p63)
