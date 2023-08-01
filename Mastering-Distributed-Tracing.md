@@ -54,6 +54,8 @@ _Distributed Tracing is End to End Observability_<br/>
 Distributed Tracing, compared to traditional monitoring/observability tools like metrics and logging, allows a macro-view into a system. It allows a request to be followed from end to end, from component to component. It allow us to establish causal relationships between components and sniff out failures or inefficiencies in our system.<br/>
 
 # Chapter 3 Distributed Tracing Fundamentals 
+JZ Notes: This chapter provides a framework for distributed tracing. It gives an architectural overview and navigates us from the instrumentation of trace points to the visualization of trace data. 
+
 > "The basic concepts of distributed tracing appears to be very straightforward: 
 1) instrumentation is inserted into chosen points of the program's code (tracepoints) and produces profiling data when executed 
 2) the profiling data is collected in a central location, correlated to a specific execution (request), arranged in the causality order, and combined into a trace that can be visualized or further analyzed" (p63)
@@ -66,10 +68,10 @@ Distributed Tracing, compared to traditional monitoring/observability tools like
 > "The key disadvantage of metadata propagation-based tracing is the expectation of a white-box system whose components can be modified accordingly" (p65) 
 
 ## Anatomy of Distributed Tracing 
-- Tracepoints 
-- Trace API/Tracing Library 
-- Collection/Normalization (Trace Model)
-- Trace Storage
-- Trace Reconstruction 
-- Data Mining 
-- Presentation/Visualization
+1.  **Trace points** : We instrument applications with trace points to create breadcrumbs for causality between traces and to capture profiling data. 
+2. **Trace API/Tracing Library**: We then use the Trace API and Tracing library tools to transfer trace points to the next step, collection/normalization.
+3. **Collection/Normalization (Trace Model)**: We take all the trace points, which can be and fit them into a common trace model representation. 
+4.  **Trace Storage**: Traces are indexed by the execution identifier. 
+5.  **Trace Reconstruction**: The execution identifier allows us to reconstruct the execution flow. 
+6.  **Data Mining**: The execution identifier also allows for further data analysis like data mining. 
+7.  **Presentation/Visualization**: Once the trace is reconstructed or aggregated for a particular query, we can visualize this data. For example, Gantt charts. 
