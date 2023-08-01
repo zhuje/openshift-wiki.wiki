@@ -1,8 +1,8 @@
 # Table of Contents 
 Mastering Distributed Tracing by Yuri Shkuro, 2019 edition<br/>
 All page references correlate to this edition. 
--
-**Introduction**
+
+- **Introduction**
 - [x] Chapter 1 Why Distributed Tracing<br/>
 - [x] Chapter 2 HodRod (tutorial)<br/>
 - [x] Chapter 3 Distributed Tracing Fundamentals<br/>
