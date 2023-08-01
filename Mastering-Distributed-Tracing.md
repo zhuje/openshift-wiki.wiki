@@ -62,4 +62,14 @@ Distributed Tracing, compared to traditional monitoring/observability tools like
 
 ## Metadata Propagation 
 > "The **global execution identifier** needs to be passed along the execution flow. This is achieved via a process known as **metadata propagation** or **distributed context propagation**." (p64)
+
 > "The key disadvantage of metadata propagation-based tracing is the expectation of a white-box system whose components can be modified accordingly" (p65) 
+
+## Anatomy of Distributed Tracing 
+- Tracepoints 
+- Trace API/Tracing Library 
+- Collection/Normalization (Trace Model)
+- Trace Storage
+- Trace Reconstruction 
+- Data Mining 
+- Presentation/Visualization
