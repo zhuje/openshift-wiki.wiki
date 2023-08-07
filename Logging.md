@@ -52,6 +52,8 @@ $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
 
       ``` 
       - <img width="1805" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bfb9828f-c556-4dd7-91e3-aa9379da96fe">
+      - point your browser at `http://localhost:9000` to see OpenShift and logging-view-plugin running locally 
+      - <img width="1440" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bf24bf34-b4cd-477e-8f92-ccbb410204a6">
 
  
 
