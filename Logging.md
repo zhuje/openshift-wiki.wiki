@@ -51,5 +51,7 @@ $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
       make start-console 
 
       ``` 
+      - <img width="1805" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bfb9828f-c556-4dd7-91e3-aa9379da96fe">
+
  
 
