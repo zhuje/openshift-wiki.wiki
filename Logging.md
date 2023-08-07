@@ -6,7 +6,7 @@ Adds a `Logs` tab under the `Observability` section. It provides a input field t
 # Repository
 [https://github.com/openshift/logging-view-plugin](https://github.com/openshift/logging-view-plugin)
 
-# Local Development 
+# OFFICAL Local Development 
 [https://github.com/openshift/logging-view-plugin/pull/129](https://github.com/openshift/logging-view-plugin/pull/129)
 The following is a snip from README.md:
 
@@ -17,3 +17,15 @@ Use the testing docker-compose to spin up loki, promtail and the proper tenant b
 ```
 $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
 ```
+
+### JZ Notes -- Local Developmetn 
+Prerequisites 
+- docker is running `docker ps`
+
+1. Run Loki locally at :3100. 
+     - Git Clone: [https://github.com/jgbernalp/containers-playground](https://github.com/jgbernalp/containers-playground) 
+     - `cd containers-playground` 
+     - `docker-compose up` 
+     - <img width="730" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/0193388b-4114-42b6-9b41-3b2a80c08772">
+
+
