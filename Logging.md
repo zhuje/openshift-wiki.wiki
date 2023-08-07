@@ -16,4 +16,4 @@ Use the testing docker-compose to spin up loki, promtail and the proper tenant b
 
 ```
 $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
-``
+```
