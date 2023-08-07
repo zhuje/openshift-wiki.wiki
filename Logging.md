@@ -18,7 +18,7 @@ Use the testing docker-compose to spin up loki, promtail and the proper tenant b
 $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
 ```
 
-### JZ Notes -- Local Developmetn 
+# JZ Notes -- Local Development 
 0. Prerequisites
 - check docker is running with the command `docker ps`
 - <img width="536" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/786ca1db-5da1-4c21-b423-fd7e2e83552a">
