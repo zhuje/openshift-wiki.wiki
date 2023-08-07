@@ -10,7 +10,7 @@ Adds a `Logs` tab under the `Observability` section. It provides a input field t
 [https://github.com/openshift/logging-view-plugin/pull/129](https://github.com/openshift/logging-view-plugin/pull/129)
 The following is a snip from README.md:
 
-> ### Running locally
+> Running locally
 Make sure you have loki running on `http://localhost:3100`
 Use the testing docker-compose to spin up loki, promtail and the proper tenant based routing that [LokiStack](https://docs.openshift.com/container-platform/4.13/logging/cluster-logging-loki.html) uses.
 
