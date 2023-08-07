@@ -19,13 +19,18 @@ $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
 ```
 
 ### JZ Notes -- Local Developmetn 
-Prerequisites 
-- docker is running `docker ps`
+0. Prerequisites
+- check docker is running with the command `docker ps`
+- <img width="536" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/786ca1db-5da1-4c21-b423-fd7e2e83552a">
 
 1. Run Loki locally at :3100. 
      - Git Clone: [https://github.com/jgbernalp/containers-playground](https://github.com/jgbernalp/containers-playground) 
      - `cd containers-playground` 
      - `docker-compose up` 
      - <img width="730" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/0193388b-4114-42b6-9b41-3b2a80c08772">
+2. Check Loki is running locally via Grafana at port :3000
+    - point your browser at http://localhost:3000
+    - on the Grafana UI go to the hamburger menu and click `Explore` to view LogQL querier 
+    - <img width="1437" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/17f10709-564d-4375-a791-39f0764c5e01">
 
 
