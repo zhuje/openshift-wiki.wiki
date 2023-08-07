@@ -32,5 +32,24 @@ $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
     - point your browser at http://localhost:3000
     - on the Grafana UI go to the hamburger menu and click `Explore` to view LogQL querier 
     - <img width="1437" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/17f10709-564d-4375-a791-39f0764c5e01">
+3. Start the Logging-view-plugin 
+    - git clone [https://github.com/openshift/logging-view-plugin](https://github.com/openshift/logging-view-plugin)
+    - `cd logging-view-plugin`
+    - ```
+       // Navigate into the the repo `logging-view plugin`
 
+      // in the frist terminal
+      make start-backend
+
+      // in a second terminal 
+      make start-frontend
+
+      // in third terminal 
+      // to select a sepcific OCP version image pass the env_var
+      // CONSOLE_IMAGE="quay.io/openshift/origin-console:4.11" \
+      // make start-console
+      make start-console 
+
+      ``` 
+ 
 
