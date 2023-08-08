@@ -1,5 +1,16 @@
 # Learning Kubernetes Basics 
 
+## Table of Contents 
+[x] Learn Kubernetes Basics 
+[] Configuration
+[] Security
+[] Stateless Applications
+[] Stateful Applications 
+[] Services 
+
+## Source 
+[https://kubernetes.io/docs/tutorials/](https://kubernetes.io/docs/tutorials/)
+
 ## Scale Your App 
 ### Purpose <br/>
 **"Scaling out a Deployment"** means running multiple instances of the same application. 
