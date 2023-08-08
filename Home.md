@@ -36,7 +36,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 [Grafana Playground: Prebuilt Examples hosted by Grafana](https://play.grafana.org/)
 
 ### Kubernetes 
-- [https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2022/home](https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2022/home)
+- [Linux Foundation edX on Kubernetes](https://learning.edx.org/course/course-v1:LinuxFoundationX+LFS158x+1T2022/home)
 - [TechWorld with Nana: Kubernetes Tutorial for Beginners](https://www.youtube.com/watch?v=X48VuDVv0do&t=759s)
 
 ### React 
