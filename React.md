@@ -2,3 +2,8 @@
 [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)
 [https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)
 
+# React Functional Components vs Plain Typescript 
+<img width="742" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/832b1dc1-8202-4a2e-a621-77626ed2833a">
+[https://stackoverflow.com/questions/59988667/typescript-react-fcprops-confusion](https://stackoverflow.com/questions/59988667/typescript-react-fcprops-confusion)
+> "It provides typechecking and autocomplete for static properties like displayName, propTypes, and defaultProps - However, there are currently known issues using defaultProps with React.FunctionComponent. See this [issue](https://github.com/typescript-cheatsheets/react#you-may-not-need-defaultprops) for details - scroll down to our defaultProps section for typing recommendations there."
+
