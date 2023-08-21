@@ -3,8 +3,8 @@
 ## Table of Contents 
 [x] Learn Kubernetes Basics 
 [] Configuration
-[] Security
-[] Stateless Applications
+[-] Security
+[x] Stateless Applications
 [] Stateful Applications 
 [] Services 
 
@@ -114,4 +114,8 @@ $ kubectl rollout undo deployments/kubernetes-bootcamp
 ```
 
 **Source:** https://kubernetes.io/docs/tutorials/kubernetes-basics/update/update-intro/
+
+
+# Stateless Applications 
+"The key difference between stateful and stateless applications is that stateless applications don't “store” data whereas stateful applications require backing storage." [Source](https://renovacloud.com/stateful-vs-stateless-architecture-overview/?lang=en#:~:text=The%20key%20difference%20between%20stateful,that%20will%20survive%20service%20restarts.)
  
