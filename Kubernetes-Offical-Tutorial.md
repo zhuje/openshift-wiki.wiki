@@ -152,11 +152,14 @@ kubectl expose deployment hello-world --type=LoadBalancer --name=my-service
 kubectl get services my-service
 
 # Find the Service's Ingress and Port 
+# this will output the `LoadBalancer Ingress` and `Port` of the service 
 kubectl describe services my-service
 
-
-
-
+# curl external IP address
+# replace <external-ip> with `LoadBalancer Ingress` value (e.g. a8939abdfb07f405e8e1cb118a6ab8e6-1537860839.us-east-2.elb.amazonaws.com )
+# replace <port> the `Port` value 
+# curl http://a8939abdfb07f405e8e1cb118a6ab8e6-1537860839.us-east-2.elb.amazonaws.com:8080
+curl http://<external-ip>:<port>
 
 ```
 
