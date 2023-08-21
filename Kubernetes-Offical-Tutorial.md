@@ -121,17 +121,17 @@ $ kubectl rollout undo deployments/kubernetes-bootcamp
 **Stateless vs Stateful Applications**
 "The key difference between stateful and stateless applications is that stateless applications don't “store” data whereas stateful applications require backing storage." [Source](https://renovacloud.com/stateful-vs-stateless-architecture-overview/?lang=en#:~:text=The%20key%20difference%20between%20stateful,that%20will%20survive%20service%20restarts.)
 
-### Exposing an External IP Address to Access an Application in a Cluster 
+## Exposing an External IP Address to Access an Application in a Cluster 
 [https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
 
-Goal: 
+### Goal: 
 - Find our service ingress 
 - Find our service port 
 - curl https://<ingress>:<port>
 
 <img width="1151" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/a5c0b81e-49ce-4ed6-8ebd-5cc360038fd2">
 
-
+### Tutorial 
 ```
 # create a namespace for our sandbox
 oc new-project jz-test
@@ -160,7 +160,8 @@ kubectl describe services my-service
 
 ```
 
-**Ingress** 
+#### Supplemental Info  
+##### Ingress
 An API object that manages external access to the services in a cluster, typically HTTP. [Source](https://kubernetes.io/docs/concepts/services-networking/ingress/#:~:text=What%20is%20Ingress%3F,Figure.)
 
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/547815d0-89c0-4b02-bb57-603b558becac)
