@@ -161,6 +161,10 @@ kubectl describe services my-service
 # curl http://a8939abdfb07f405e8e1cb118a6ab8e6-1537860839.us-east-2.elb.amazonaws.com:8080
 curl http://<external-ip>:<port>
 
+# Clean up 
+kubectl delete services my-service
+kubectl delete deployment hello-world
+
 ```
 
 #### Supplemental Info  
