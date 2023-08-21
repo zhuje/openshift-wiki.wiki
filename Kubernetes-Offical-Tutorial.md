@@ -117,5 +117,47 @@ $ kubectl rollout undo deployments/kubernetes-bootcamp
 
 
 # Stateless Applications 
+ 
+**Stateless vs Stateful Applications**
 "The key difference between stateful and stateless applications is that stateless applications don't “store” data whereas stateful applications require backing storage." [Source](https://renovacloud.com/stateful-vs-stateless-architecture-overview/?lang=en#:~:text=The%20key%20difference%20between%20stateful,that%20will%20survive%20service%20restarts.)
+
+### Exposing an External IP Address to Access an Application in a Cluster 
+[https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/](https://kubernetes.io/docs/tutorials/stateless-application/expose-external-ip-address/)
+
+Goal: 
+- Find our service ingress 
+- Find our service port 
+- curl https://<ingress>:<port>
+
+<img width="1151" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/a5c0b81e-49ce-4ed6-8ebd-5cc360038fd2">
+
+
+```
+# create a namespace for our sandbox
+oc new-project jz-test
+
+# create a deployment 
+kubectl apply -f https://k8s.io/examples/service/load-balancer-example.yaml
+
+# check deployment and replicaSets have been created 
+kubectl get deployments hello-world
+kubectl describe deployments hello-world
+kubectl get replicasets
+kubectl describe replicasets
+
+# create a service 
+kubectl expose deployment hello-world --type=LoadBalancer --name=my-service 
+
+# check service is created 
+kubectl get services my-service
+kubectl describe services my-service
+
+
+
+```
+
+**NodePort v. Port v. TargetPort**
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/d29a2a0e-415c-4547-8007-f720abc63dc1)
+[Source](https://stackoverflow.com/questions/49981601/difference-between-targetport-and-port-in-kubernetes-service-definition)
+
  
