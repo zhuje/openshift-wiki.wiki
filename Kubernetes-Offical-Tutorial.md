@@ -168,7 +168,7 @@ An API object that manages external access to the services in a cluster, typical
 [Source](https://matthewpalmer.net/kubernetes-app-developer/articles/kubernetes-ingress-guide-nginx-example.html)
 
 
-**NodePort v. Port v. TargetPort**
+##### NodePort v. Port v. TargetPort
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/d29a2a0e-415c-4547-8007-f720abc63dc1)
 [Source](https://stackoverflow.com/questions/49981601/difference-between-targetport-and-port-in-kubernetes-service-definition)
 
