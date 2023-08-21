@@ -2,7 +2,7 @@
 
 ## Table of Contents 
 [x] Learn Kubernetes Basics 
-[] Configuration
+[-] Configuration 
 [-] Security
 [x] Stateless Applications
 [] Stateful Applications 
@@ -179,4 +179,3 @@ An API object that manages external access to the services in a cluster, typical
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/d29a2a0e-415c-4547-8007-f720abc63dc1)
 [Source](https://stackoverflow.com/questions/49981601/difference-between-targetport-and-port-in-kubernetes-service-definition)
 
- 
