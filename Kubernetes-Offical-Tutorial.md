@@ -150,11 +150,22 @@ kubectl expose deployment hello-world --type=LoadBalancer --name=my-service
 
 # check service is created 
 kubectl get services my-service
+
+# Find the Service's Ingress and Port 
 kubectl describe services my-service
 
 
 
+
+
 ```
+
+**Ingress** 
+An API object that manages external access to the services in a cluster, typically HTTP. [Source](https://kubernetes.io/docs/concepts/services-networking/ingress/#:~:text=What%20is%20Ingress%3F,Figure.)
+
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/547815d0-89c0-4b02-bb57-603b558becac)
+[Source](https://matthewpalmer.net/kubernetes-app-developer/articles/kubernetes-ingress-guide-nginx-example.html)
+
 
 **NodePort v. Port v. TargetPort**
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/d29a2a0e-415c-4547-8007-f720abc63dc1)
