@@ -54,3 +54,10 @@ _Source_: <br/>
 $ any line that begins with a $ (dollar-sign) is a Command Line Argument to be entered into a CLI command line interface (e.g., a terminal)
 $ <fooBar> any argument within <> (the greater and less than symbols) is supposed to be replaced with something specific determined by the user (e.g., $ open <fooFile>, $ open my_file.txt) 
 ```
+
+### github.dev editor 
+https://docs.github.com/en/codespaces/the-githubdev-web-based-editor
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/09665fc3-4a19-4152-9107-3f2ee734bf0b)
+
+<img width="2560" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/b76efd07-79f5-44fb-ab77-fb007a0232e6">
+
