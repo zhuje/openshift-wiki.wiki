@@ -52,6 +52,13 @@ Operators are automations meant to replace ‘human operators’.
 
 > “In addition, **Operators actually allow for automatic implementation of typical Day-1 tasks** (installation, configuration, etc.) **and Day-2 tasks** (reconfiguration, upgrade, backup, failover, recovery, etc.), for a software running within the Kubernetes cluster, integrating natively with Kubernetes concepts and APIs. …In this way, the Operators **serve the purpose of automating the entire life cycle of the software they manage,** taking over the classic tasks to be done for day 1 and day 2 that, without automation, would have to be performed by one or more human operators.” [4]
 
+# Operator Capability Levels 
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/39446134-ad96-4097-88e2-3e1ec9fc1514)
+[Source](https://sdk.operatorframework.io/docs/overview/operator-capabilities/) 
+
+
+
+
 # Sources 
 
 1. **Creating Custom Kubernetes Operators**
