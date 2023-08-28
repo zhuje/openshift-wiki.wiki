@@ -16,6 +16,7 @@ Goals:
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
 ### OpenShift Developer's Sandbox 
+- [https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
 - [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
 ### RedHat Products and Technology (PnT) BootCamp 
