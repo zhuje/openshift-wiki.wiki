@@ -9,3 +9,11 @@
 
 > "It provides typechecking and autocomplete for static properties like displayName, propTypes, and defaultProps - However, there are currently known issues using defaultProps with React.FunctionComponent. See this [issue](https://github.com/typescript-cheatsheets/react#you-may-not-need-defaultprops) for details - scroll down to our defaultProps section for typing recommendations there."
 
+# Context and Providers 
+Source : [https://www.freecodecamp.org/news/context-api-in-react/](https://www.freecodecamp.org/news/context-api-in-react/)
+- Providers create a store. 
+- Context is how access the store. 
+- This avoids 'prop drilling'. Prop drilling means passing your props down through several layers before it reaches the right component. This adds unnecessary bulk to your code and can confuse if the prop is doing nothing but being passed down to a child component. 
+
+
+
