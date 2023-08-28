@@ -14,10 +14,10 @@ Source : [https://www.freecodecamp.org/news/context-api-in-react/](https://www.f
 - Providers create a store. 
 - Context is how access the store. 
 - This avoids 'prop drilling'. Prop drilling means passing your props down through several layers before it reaches the right component. This adds unnecessary bulk to your code and can confuse if the prop is doing nothing but being passed down to a child component. 
+- BEFORE : Image show prop drilling <br/>
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/c1fc0da2-74b1-4d00-9ceb-417f3721fd2b)
-> ^ Image show prop drilling 
+- AFTER:  Image shows Context API usage <br/>
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/a6e963be-d39a-42c2-bf01-1ada5aae07a4)
-> ^ Image shows Context API usage 
 
 
 
