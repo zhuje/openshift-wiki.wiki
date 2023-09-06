@@ -54,3 +54,7 @@ Quarterly Business Review for the OpenShift Observability group. These provide a
 ### 2023 Q3 
 [https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482](https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482)
 
+# Release Dates 
+Schedule of OpenShift Container Platform release dates: 
+[https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0](https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0)
+
