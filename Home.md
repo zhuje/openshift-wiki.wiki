@@ -3,7 +3,7 @@ This wiki holds information about OpenShift/Kubernetes with specific references 
 
 # OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config
--- | -- | -- | -- 
+-- | -- | -- | -- | --
 Logging | [Loki](https://github.com/openshift/loki) | https://github.com/openshift/logging-view-plugin | [logging_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/logging-view-plugin)
 Monitoring | [Cluster Monitoring Operator (Thanos\Prometheus)](https://github.com/openshift/cluster-monitoring-operator) |   https://github.com/openshift/monitoring-plugin | [monitoring_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/monitoring-plugin)
 Tracing* | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https://github.com/zhuje/tracing-console-plugin 
