@@ -51,7 +51,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 # Quarterly Business Review 
 Quarterly Business Review for the OpenShift Observability group. These provide a great summary of progress from last quarter to this quarter and future roadmaps. 
  
-### 2023 Q3 
+### 2023 Q3 (September 5 - 8) 
 [https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482](https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482)
 
 # Release Dates 
