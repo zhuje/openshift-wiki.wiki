@@ -59,8 +59,7 @@ Quarterly Business Review for the OpenShift Observability group. These provide a
 [https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0](https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0)
 
 ### Release 
-x.y.z
-major.minor.patch
+x.y.z = major.minor.patch
 
 
 # EPIC Project (Engineering Promotion Improvement Champion)
