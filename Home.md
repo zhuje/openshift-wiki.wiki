@@ -58,3 +58,7 @@ Quarterly Business Review for the OpenShift Observability group. These provide a
 Schedule of OpenShift Container Platform release dates: 
 [https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0](https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0)
 
+# EPIC Project (Engineering Promotion Improvement Champion)
+Engineering Promotion Framework
+[https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY](https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY)
+
