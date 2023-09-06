@@ -48,4 +48,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 - [TS Playground](https://www.typescriptlang.org/play)
 - [Basics of Typescript: Types, Classes, Interface, Generics](https://www.typescripttutorial.net/typescript-tutorial/typescript-class/)
 
+# Quarterly Business Review 
+### 2023 Q3 
+[https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482](https://docs.google.com/spreadsheets/d/1ml9uqo247bMyVBAq7BoDjW9ofDoK5ug2-d1fWZw56Qc/edit#gid=1752649482)
 
