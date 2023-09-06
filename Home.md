@@ -4,10 +4,10 @@ This wiki holds information about OpenShift/Kubernetes with specific references 
 # OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config
 -- | -- | -- | -- | --
-**Logging** | [Loki](https://github.com/openshift/loki) | https://github.com/openshift/logging-view-plugin | [logging_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/logging-view-plugin)
-**Monitoring** | [Cluster Monitoring Operator (Thanos\Prometheus)](https://github.com/openshift/cluster-monitoring-operator) |   https://github.com/openshift/monitoring-plugin | [monitoring_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/monitoring-plugin)
+**Logging** | [Loki](https://github.com/openshift/loki) | https://github.com/openshift/logging-view-plugin | wiki-TBD | [logging_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/logging-view-plugin)
+**Monitoring** | [Cluster Monitoring Operator (Thanos\Prometheus)](https://github.com/openshift/cluster-monitoring-operator) |   https://github.com/openshift/monitoring-plugin | wiki-TBD |[monitoring_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/monitoring-plugin)
 **Tracing*** | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https://github.com/zhuje/tracing-console-plugin 
-Dashboard | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin) | [dashboard_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/console-dashboards-plugin)
+**Dashboard** | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin) | [dashboard_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/console-dashboards-plugin)
 
 *plugin is still in progress 
 
