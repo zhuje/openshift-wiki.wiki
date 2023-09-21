@@ -6,7 +6,7 @@ What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
 # Tutorials 
-### Some things to Keep in Mind 
+### Some Things to Keep in Mind 
 70% is doing, 20% is discussion, 10% is reading <br/>
 
 Goals: 
