@@ -53,6 +53,9 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 ### OpenShift Console 
 [https://github.com/openshift/console](https://github.com/openshift/console)
 
+### korrel8r
+[https://github.com/korrel8r/korrel8r#quick-start](https://github.com/korrel8r/korrel8r#quick-start)
+
 
 # Topics to know for OpenShift Observability UI 
 - Monitoring 
