@@ -15,15 +15,15 @@ Goals:
 ### Kubernetes 
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
+### Operators 
+[https://www.youtube.com/watch?v=pTbuHoMp68s](https://www.youtube.com/watch?v=pTbuHoMp68s)
+
 ### OpenShift Developer's Interactive Tutorials and Sandbox 
 - [https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
 - [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
 ### RedHat Products and Technology (PnT) BootCamp 
 [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
-
-### Operators 
-[https://www.youtube.com/watch?v=pTbuHoMp68s](https://www.youtube.com/watch?v=pTbuHoMp68s)
 
 ### React 
 **React 101** <br/> 
