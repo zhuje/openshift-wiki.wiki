@@ -6,11 +6,17 @@ What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
 # Tutorials 
+### Some things to Keep in Mind 
 70% is doing, 20% is discussion, 10% is reading <br/>
 
 Goals: 
 - understand standard industry practices
 - defines a mental model of how these technologies interact 
+
+Order of Learning: <br/>
+- Docker (building containers) 
+- Kubernetes (container orchestration) 
+- Operator SDK (automating and self-healing applications) 
 
 ### Kubernetes 
 - [Kubernetes Tutorial for Beginners from TechWorld with Nana](https://www.youtube.com/watch?v=X48VuDVv0do)
