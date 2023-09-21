@@ -22,6 +22,9 @@ Goals:
 ### RedHat Products and Technology (PnT) BootCamp 
 [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
+### Operators 
+[https://www.youtube.com/watch?v=pTbuHoMp68s](https://www.youtube.com/watch?v=pTbuHoMp68s)
+
 ### React 
 **React 101** <br/> 
 - [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)<br/> <br/>
