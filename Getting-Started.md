@@ -17,7 +17,7 @@ Goals:
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
 ### Operators 
-[Linux Foundation ](https://www.youtube.com/watch?v=pTbuHoMp68s)
+[Tutorial: Introduction to Kubernetes Operators and the Operator Framework from Linux Foundation](https://www.youtube.com/watch?v=pTbuHoMp68s)
 
 ### OpenShift Developer's Interactive Tutorials and Sandbox 
 - [https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
