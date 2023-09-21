@@ -13,11 +13,11 @@ Goals:
 - defines a mental model of how these technologies interact 
 
 ### Kubernetes 
-- [https://www.youtube.com/watch?v=X48VuDVv0do](https://www.youtube.com/watch?v=X48VuDVv0do)
+- [Kubernetes Tutorial for Beginners from TechWorld with Nana](https://www.youtube.com/watch?v=X48VuDVv0do)
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
 ### Operators 
-[https://www.youtube.com/watch?v=pTbuHoMp68s](https://www.youtube.com/watch?v=pTbuHoMp68s)
+[Linux Foundation ](https://www.youtube.com/watch?v=pTbuHoMp68s)
 
 ### OpenShift Developer's Interactive Tutorials and Sandbox 
 - [https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
