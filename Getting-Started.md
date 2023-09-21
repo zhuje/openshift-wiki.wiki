@@ -17,18 +17,18 @@ Goals:
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
 ### Operators 
-[Tutorial: Introduction to Kubernetes Operators and the Operator Framework from Linux Foundation](https://www.youtube.com/watch?v=pTbuHoMp68s)
+- [Tutorial: Introduction to Kubernetes Operators and the Operator Framework from Linux Foundation](https://www.youtube.com/watch?v=pTbuHoMp68s)
 
 ### OpenShift Developer's Interactive Tutorials and Sandbox 
 - [https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
 - [https://developers.redhat.com/developer-sandbox/activities](https://developers.redhat.com/developer-sandbox/activities)
 
 ### RedHat Products and Technology (PnT) BootCamp 
-[https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
+- [https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides](https://source.redhat.com/groups/public/pnt_intern_program/bootcamp_recordings_and_slides)
 
 ### React 
 - React 101: [https://www.codecademy.com/learn/react-101](https://www.codecademy.com/learn/react-101)
-- React Advanced:[https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)<br/> 
+- React Advanced: [https://www.codecademy.com/learn/learn-advanced-react](https://www.codecademy.com/learn/learn-advanced-react)<br/> 
 
 # E-Books 
 ### Red Hat Free Ebooks 
