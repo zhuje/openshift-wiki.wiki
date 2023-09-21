@@ -13,6 +13,7 @@ Goals:
 - defines a mental model of how these technologies interact 
 
 ### Kubernetes 
+- [https://www.youtube.com/watch?v=X48VuDVv0do](https://www.youtube.com/watch?v=X48VuDVv0do)
 - [https://kubebyexample.com/](https://kubebyexample.com/)
 
 ### Operators 
