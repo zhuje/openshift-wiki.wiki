@@ -90,5 +90,18 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
     - Podman 
 - CommandLine for OpenShift (oc) 
 
+# Soft-Skills and Groups
+### WIT WISE (Women in Technology) 
+[https://www.thewitnetwork.com/wit_wise_women_in_software_en.php](https://www.thewitnetwork.com/wit_wise_women_in_software_en.php)
+
+#### Women's Leadership Community 
+[https://source.redhat.com/communities/diversity_and_inclusion/wlc](https://source.redhat.com/communities/diversity_and_inclusion/wlc)
+
+#### Mental Health and Neurodivergence 
+[https://source.redhat.com/about_red_hat/we_are_red_hat/inclusion/diversityinclusioncommunities](https://source.redhat.com/about_red_hat/we_are_red_hat/inclusion/diversityinclusioncommunities)
+
+#### Toast Masters (Public Speaking) 
+[https://source.redhat.com/groups/public/openvoice-toastmasters-red-hat](https://source.redhat.com/groups/public/openvoice-toastmasters-red-hat
+)
 
 
