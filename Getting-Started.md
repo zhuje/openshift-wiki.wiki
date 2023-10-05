@@ -48,6 +48,9 @@ Order of Learning: <br/>
 ### Google's SRE (site reliability engineer -- describes use cases for observability) 
 [https://sre.google/books/](https://sre.google/books/)
 
+### Learning Arcade 
+[https://arcade.redhat.com/](https://arcade.redhat.com/)
+
 # Repositories 
 ### OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki 
