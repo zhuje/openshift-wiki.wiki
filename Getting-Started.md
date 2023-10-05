@@ -50,6 +50,7 @@ Order of Learning: <br/>
 
 ### Learning Arcade 
 [https://arcade.redhat.com/](https://arcade.redhat.com/)
+[https://www.codingame.com/start/](https://www.codingame.com/start/)
 
 # Repositories 
 ### OpenShift Observability UI Plugins 
