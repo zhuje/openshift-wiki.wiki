@@ -4,6 +4,14 @@ https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your
 ### OpenShift Observability Onboarding Guide 
 What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
+
+# Tools Access 
+### The Source 
+Red Hat's Intranet 
+[https://sour[ce.redhat.com/](https://source.redhat.com/)
+### ServiceNow 
+Red Hat's Service Request Portal 
+[https://redhat.service-now.com/help?id=rh_landing](https://redhat.service-now.com/help?id=rh_landing)
 ### Errata Tool Access 
 ##### Prerequisite: 
 You need to turn on your VPN. When asked to log in use your Red Hat username and <b>Kerberos<b/> password (not your pin + authentication code).
