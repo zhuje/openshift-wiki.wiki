@@ -4,6 +4,17 @@ https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your
 ### OpenShift Observability Onboarding Guide 
 What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
+### Errata Tool Access 
+##### Prerequisite: 
+You need to turn on your VPN. When asked to log in use your Red Hat username and <b>Kerberos<b/> password (not your pin + authentication code).
+#### Instructions: 
+Request for both the Stage and Production Errata Tool Access. In the form answer `For service account: no`, `Select Role: Devel`. Service accounts are for automated services, and the role `Devel` is the developer role. 
+#### Links: 
+Request Forms : [https://redhat.service-now.com/help?id=rh_search&q=errata tool&ct=sc](https://redhat.service-now.com/help?id=rh_search&q=errata%20tool&ct=sc)
+<br/>
+Errata Tool Documentation: [https://errata.devel.redhat.com/documentation/user-guide/intro-introduction.html#roles](https://errata.devel.redhat.com/documentation/user-guide/intro-introduction.html#roles)
+
+
 
 # Tutorials 
 ### Some Things to Keep in Mind 
