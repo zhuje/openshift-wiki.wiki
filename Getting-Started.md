@@ -123,4 +123,7 @@ Dashboard | No Operator -- this allows custom dashboards | https://github.com/op
 [https://source.redhat.com/groups/public/openvoice-toastmasters-red-hat](https://source.redhat.com/groups/public/openvoice-toastmasters-red-hat
 )
 
+### Affinity Groups sponsored by Red Hat Diversity, Equity, and Inclusion 
+[https://redhat.affinities.io/1/app-f1_19l6b08r/home](https://redhat.affinities.io/1/app-f1_19l6b08r/home)
+<img width="955" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/41c41138-afea-4d44-94df-4a7a6827fedb">
 
