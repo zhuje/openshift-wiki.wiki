@@ -1,6 +1,10 @@
 # About 
 This wiki holds information about OpenShift/Kubernetes with specific references to the OpenShift Observability UI team. 
 
+# Onboarding 
+[https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit)
+
+
 # OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config
 -- | -- | -- | -- | --
