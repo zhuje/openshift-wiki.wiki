@@ -13,8 +13,8 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 **Tracing*** | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https://github.com/zhuje/tracing-console-plugin | wiki-TBD | prow-config-TBD
 **Dashboard** | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin) | [dashboard_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/console-dashboards-plugin)
 
-* Plugin is still in progress 
-** Must be signed in to Red Hat VPN 
+* *Plugin is still in progress 
+* **Must be signed in to Red Hat VPN 
 
 # Topics to know for OpenShift Observability UI 
 - Monitoring 
