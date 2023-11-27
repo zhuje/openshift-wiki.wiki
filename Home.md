@@ -16,6 +16,10 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 * *Plugin is still in progress 
 * **Must be signed in to Red Hat VPN 
 
+# Product Sense (OpenShift User Analytics) 
+* must be subscribed to Google Group > [Telesense](https://groups.google.com/a/redhat.com/g/telesense-users)  
+* then access [Product Sense](https://10ay.online.tableau.com/#/site/redhatanalytics/views/ProductSense/GrowthTrends?%3Aiid=1)
+
 # Topics to know for OpenShift Observability UI 
 - Monitoring 
     - Prometheus, Thanos 
