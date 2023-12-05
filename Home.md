@@ -52,6 +52,9 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 - [React + Typescript Best Practices/ Cheatsheet](https://react-typescript-cheatsheet.netlify.app/)
 - [Code Academy React 101](https://www.codecademy.com/learn/react-101)
 - [Code Academy React Advanced](https://www.codecademy.com/learn/learn-advanced-react)
+- Optimization : 
+    - [Lazy loading (load component only when needed - web browser bundling optimization)](https://legacy.reactjs.org/docs/code-splitting.html)
+    - [Intersection observer (load only part of the page that is visible)](https://dev.to/producthackers/intersection-observer-using-react-49ko) 
 
 ### Typescript 
 - [TS Playground](https://www.typescriptlang.org/play)
