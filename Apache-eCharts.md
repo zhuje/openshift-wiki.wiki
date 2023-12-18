@@ -4,7 +4,7 @@ Source: [https://echarts.apache.org/handbook/en/concepts/dataset/](https://echar
 
 ```
 const fooEChartComponent = (() => {
-	// Dataset Format 
+	// Dataset -- generate data points 
 	const mockDataset = [
 	      {
 	        source: [ 
@@ -24,10 +24,12 @@ const fooEChartComponent = (() => {
 	    return mockDataset
 	]
 	
+        // Create a formatting template for each series in the data set 
 	const mockSeriesFormatting = [
 	    {...seriesFormatting, datasetIndex:0}, {...seriesFormatting, datasetIndex: 1}
 	 ]
 	
+        // Render Charts with options (dataset and series formatting) 
 	const options: EChartsOption = {
 	    dataset: dataset,
 	    series: mockSeriesFormatting,
