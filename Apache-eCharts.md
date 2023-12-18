@@ -1,7 +1,10 @@
 # How to Reference Several Data sets 
-Source: [https://echarts.apache.org/handbook/en/concepts/dataset/](https://echarts.apache.org/handbook/en/concepts/dataset/)
+### Source: [https://echarts.apache.org/handbook/en/concepts/dataset/](https://echarts.apache.org/handbook/en/concepts/dataset/)
+
+### Figure 1. Docs from Apache ECharts
 <img width="503" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/4f8ff8ef-9df9-4930-9aa1-3c419bc37891">
 
+### Figure 2. Example Code 
 ```
 const fooEChartComponent = (() => {
 	// Dataset -- generate data points 
