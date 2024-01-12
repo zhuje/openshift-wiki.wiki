@@ -5,6 +5,18 @@ https://source.redhat.com/groups/public/openshift/openshift_wiki/setting_up_your
 What to do in your first two months. <br/>
 [https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit](https://docs.google.com/document/d/19PaKuf-jDJ3mwkYK946xiA2jxsFEX3L296JIJQIBDgE/edit) 
 
+# OpenShift Tutorials 
+### Home for OpenShift and Kubernetes Learning 
+[https://developers.redhat.com/learn/openshift](https://developers.redhat.com/learn/openshift)
+### Foundations of OpenShift 
+[https://developers.redhat.com/learn/openshift/foundations-openshift](https://developers.redhat.com/learn/openshift/foundations-openshift)
+### Container Fundamentals 
+[https://developers.redhat.com/learn/openshift/container-fundamentals](https://developers.redhat.com/learn/openshift/container-fundamentals)
+### Using OpenShift
+[https://developers.redhat.com/learn/openshift/using-openshift](https://developers.redhat.com/learn/openshift/using-openshift)
+### Using OpenShift Pipelines 
+[https://developers.redhat.com/developer-sandbox/activities/using-openshift-pipelines](https://developers.redhat.com/developer-sandbox/activities/using-openshift-pipelines)
+
 # Tools Access 
 ### The Source 
 Red Hat's Intranet 
