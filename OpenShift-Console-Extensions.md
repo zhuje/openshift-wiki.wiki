@@ -23,7 +23,8 @@ You must name this file `console-extensions.json` … there is probably some ope
         ```
         
 
-<b>2. In `package.json` define a `consolePlugin` . </b>
+<b>2. In `package.json` define a `consolePlugin` and then expose the modules that will provide the extension functionality. </b>
+In the example below, look at "LogActionsProvider": "./hooks/useLogActionsExtension". The reference 'LogActionsProvider' is now pointing to the exact file we need to make our extension work. 
 - Example Code
     
     ```jsx
