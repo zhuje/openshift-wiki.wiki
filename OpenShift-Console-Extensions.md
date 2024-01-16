@@ -7,7 +7,7 @@ Console Extensions are plugins that allow you to inject additional functionality
 This ‘provider’ creates the functionality that will be consumed. 
 
 <b>1. Create a `console-extensions.json` file that declares all the available extensions/plugins in your provider.</b> <br>
-You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. You can use this function to access the  store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
+You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. Later, a consumer can use this extension by accessing the store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
 - Example Code
         
         ```jsx
