@@ -110,3 +110,14 @@ https://github.com/openshift/console/blob/master/frontend/packages/console-dynam
 1. OpenShift Dynamic Plugin Demo 
 
 https://github.com/openshift/console/tree/8bde63cc9377ea70c55eae14d60313ef6ff191b2/dynamic-demo-plugin
+
+# Example 2 of Setting up a Console Extension Provider 
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/c1e73545-7fc2-44c3-97a8-77f6a24ca74c)
+
+1. `console-extensions.json`
+    - [[console.navigation/href](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref) > href : an `href` is html element; its a link you can click on. This creates the ‘Observe > Perses Dashboard’ button you see in the picture below
+    - [[console.page/route](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute) : uses <React.BrowerRouter> and <React.Route> to create paths within our application to different pages `localhost:9000/perses-dashboards`
+2. Component contains the `hello world` you’ll see when you click the href ‘Observe > Perses Dashboards’ and it leads you to the path `localhost:9000/perses-dashboards`
+3. Expose the Module : The module is step #2, its the component we want to render. The plugin is by default private, you need to expose the module to make it public. Once its exposed the OpenShift console can GET the component and rendering it in the console. 
+
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/9a9fc2df-b14b-4bc1-b4b1-df40abe7a532)
