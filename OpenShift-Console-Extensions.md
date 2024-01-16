@@ -5,7 +5,7 @@ Console Extensions are plugins that allow you to inject additional functionality
 ## Setting Up the ‘Provider’
 <img width="2250" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1fd87266-e24d-4336-be5b-7ad80ab4f8c1">
 
-This ‘provider’ creates the functionality that will be consumed. 
+Figure 1. Shows the ‘provider’  which creates the functionality that will be consumed. This is an screenshot of the 3 steps that need to be taken to create an extension. 
 
 <b>1. Create a `console-extensions.json` file that declares all the available extensions/plugins in your provider.</b> <br>
 You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. Later, a consumer can use this extension by accessing the store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
