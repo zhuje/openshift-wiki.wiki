@@ -10,7 +10,7 @@ This ‘provider’ creates the functionality that will be consumed.
     - Example Code
         
         ```jsx
-        // /Users/jezhu/Git/Logging/logging-view-plugin/web/console-extensions.json
+        // [logging-view-plugin/web/console-extensions.json](https://github.com/openshift/logging-view-plugin/blob/main/web/console-extensions.json)
         [
         	{
             "type": "console.action/provider", // types are defined in SDK https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consoleactionprovider
@@ -26,7 +26,7 @@ This ‘provider’ creates the functionality that will be consumed.
 - Example Code
     
     ```jsx
-    // /Users/jezhu/Git/Logging/logging-view-plugin/web/package.json
+    // [logging-view-plugin/web/package.json](https://github.com/openshift/logging-view-plugin/blob/main/web/package.json)
     {
     	name:...
     	version:...
@@ -59,7 +59,7 @@ This ‘provider’ creates the functionality that will be consumed.
 - Example Code
     
     ```tsx
-    // /Users/jezhu/Git/Logging/logging-view-plugin/web/src/hooks/useLogActionsExtension.tsx
+    // [logging-view-plugin/web/src/hooks/useLogActionsExtension.tsx](https://github.com/openshift/logging-view-plugin/blob/main/web/src/hooks/useLogActionsExtension.tsx)
     import { Action, Alert, ExtensionHook } from '@openshift-console/dynamic-plugin-sdk';
     import { ListIcon } from '@patternfly/react-icons';
     import React from 'react';
