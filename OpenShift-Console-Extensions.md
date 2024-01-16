@@ -6,8 +6,9 @@ Console Extensions are plugins that allow you to inject additional functionality
 
 This ‘provider’ creates the functionality that will be consumed. 
 
-1. Create a `console-extensions.json` file that declares all the available extensions/plugins in your provider. You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. You can use this function to access the  store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
-    - Example Code
+<b>1. Create a `console-extensions.json` file that declares all the available extensions/plugins in your provider.</b> <br>
+You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. You can use this function to access the  store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
+- Example Code
         
         ```jsx
         // [logging-view-plugin/web/console-extensions.json](https://github.com/openshift/logging-view-plugin/blob/main/web/console-extensions.json)
@@ -22,7 +23,7 @@ This ‘provider’ creates the functionality that will be consumed.
         ```
         
 
-1. In `package.json` define a `consolePlugin` . 
+<b>2. In `package.json` define a `consolePlugin` . </b>
 - Example Code
     
     ```jsx
@@ -55,7 +56,7 @@ This ‘provider’ creates the functionality that will be consumed.
     }
     ```
     
-1. Define your extensions in the module you exposed (e.g., `useLogsActionsExtension`)
+<b>3. Define your extensions in the module you exposed (e.g., `useLogsActionsExtension`)</b>
 - Example Code
     
     ```tsx
