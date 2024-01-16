@@ -1,9 +1,9 @@
 Console Extensions are plugins that allow you to inject additional functionality into existing applications. 
 
 # Instructions
-<img width="2250" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1fd87266-e24d-4336-be5b-7ad80ab4f8c1">
 
 ## Setting Up the ‘Provider’
+<img width="2250" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1fd87266-e24d-4336-be5b-7ad80ab4f8c1">
 
 This ‘provider’ creates the functionality that will be consumed. 
 
