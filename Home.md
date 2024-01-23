@@ -78,3 +78,8 @@ x.y.z = major.minor.patch
 Engineering Promotion Framework
 [https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY](https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY)
 
+# Planning Resources 
+**Observability Analytics/UI Features 2024 & Beyond **
+[https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
+- This is prioritization for issues by Critical, Major, Normal 
+
