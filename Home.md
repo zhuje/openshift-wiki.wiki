@@ -26,6 +26,8 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 - Logging 
      - Loki 
 - Tracing 
+    - Tempo 
+    - OpenTelemetry
     - Jaeger 
 - Visualization 
     - Typescript 
