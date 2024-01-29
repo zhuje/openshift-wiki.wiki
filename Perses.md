@@ -1,8 +1,11 @@
 # Introduction 
 ### Live Demo Site 
 [https://demo.perses.dev/](https://demo.perses.dev/)
-username: admin 
+username: admin </br>
 password: password
+
+### Documentation
+[https://perses.dev/](https://perses.dev/)
 
 ### Repo
 [https://github.com/perses/perses](https://github.com/perses/perses)
