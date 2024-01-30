@@ -16,3 +16,7 @@ password: password
 
 ### Editing Panel Overview
 <img width="873" alt="Screenshot 2023-12-12 at 11 23 39" src="https://github.com/zhuje/openshift-wiki/assets/59589720/c4af3de9-f30a-4bc3-a2ea-2014839a5bc9">
+
+### OpenShift Integration (REQUIRES RED HAT SSO) 
+#### Mockup for integrating Perses Dashboards into OpenShift Dashboards 
+[https://docs.google.com/document/d/1pK3qVQ-jvXF9jD9ySaWoCMr-dqFQ7zeNedxRi7UWkT8/edit#heading=h.2mig9v8s38t](https://docs.google.com/document/d/1pK3qVQ-jvXF9jD9ySaWoCMr-dqFQ7zeNedxRi7UWkT8/edit#heading=h.2mig9v8s38t) 
