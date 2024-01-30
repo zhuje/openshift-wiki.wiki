@@ -13,13 +13,13 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 **Tracing*** | [Jaeger](https://github.com/jaegertracing/jaeger-operator) |  https://github.com/zhuje/tracing-console-plugin | wiki-TBD | prow-config-TBD
 **Dashboard** | No Operator -- this allows custom dashboards | https://github.com/openshift/console-dashboards-plugin | [dashboard-console-plugin](https://github.com/zhuje/openshift-wiki/wiki/Plugins#dashboard-console-plugin) | [dashboard_prow_config](https://github.com/openshift/release/tree/master/core-services/prow/02_config/openshift/console-dashboards-plugin)
 
+* *Plugin is still in progress 
+* **Must be signed in to Red Hat VPN 
 
 ### Observability UI Operator
 Installs UI plugins for the user. 
 [https://github.com/jgbernalp/observability-ui-operator/](https://github.com/jgbernalp/observability-ui-operator/). 
 
-* *Plugin is still in progress 
-* **Must be signed in to Red Hat VPN 
 
 # Product Sense (OpenShift User Analytics) 
 * must be subscribed to Google Group > [Telesense](https://groups.google.com/a/redhat.com/g/telesense-users)  
