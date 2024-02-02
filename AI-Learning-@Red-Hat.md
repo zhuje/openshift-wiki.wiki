@@ -1,0 +1,1 @@
+[https://source.redhat.com/departments/products_and_global_engineering/p_and_ge_content/ai_learning](https://source.redhat.com/departments/products_and_global_engineering/p_and_ge_content/ai_learning)
