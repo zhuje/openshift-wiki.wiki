@@ -103,6 +103,12 @@ In the example below, look at "LogActionsProvider": "./hooks/useLogActionsExtens
 
 The ‘consumer’ is the application that will receive the plugin. 
 
+### Example of consuming an ActionProvider 
+[https://github.com/openshift/monitoring-plugin/pull/95/files](https://github.com/openshift/monitoring-plugin/pull/95/files)
+
+<img width="900" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/09b22863-8c61-4dc7-bca5-7b6acf7b83f6">
+Figure. ActionProvider will hook into plugins that only have the matching contextId. 
+
 # Resources
 
 1. OpenShift Console Dynamic Plugin SDK — console extensions  
