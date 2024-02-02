@@ -105,7 +105,7 @@ The ‘consumer’ is the application that will receive the plugin.
 
 ### Example of consuming an ActionProvider 
 <img width="900" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/09b22863-8c61-4dc7-bca5-7b6acf7b83f6">
-**Figure**. `ActionServiceProvider` will hook into plugins that only have the matching `contextId`. Resource: [https://github.com/openshift/monitoring-plugin/pull/95/files](https://github.com/openshift/monitoring-plugin/pull/95/files)
+**Figure 4.** `ActionServiceProvider` will hook into plugins that only have the matching `contextId`. The `contextId` is set in an application's 'console-extension.json' (see Figure 1 above).  Resource: [https://github.com/openshift/monitoring-plugin/pull/95/files](https://github.com/openshift/monitoring-plugin/pull/95/files)
 
 
 # Resources
