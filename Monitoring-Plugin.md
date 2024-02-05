@@ -5,6 +5,7 @@
 ![monitoring-overview](https://github.com/zhuje/openshift-wiki/assets/59589720/5b312e00-84f8-4a43-b47f-f025d2bb28d3)
 **Source:** [https://docs.openshift.com/container-platform/4.10/monitoring/monitoring-overview.html](https://docs.openshift.com/container-platform/4.10/monitoring/monitoring-overview.html)
 
+# Notes About the Code 
 ### Test the Console Monitoring Pages Locally
 I experimented a bit more and discussed more on that other thread. To summarize, currently we have two ways to test the console monitoring pages locally.
 If you are working on the monitoring-plugin codebase:
