@@ -36,9 +36,9 @@ Alternatively, use a docker image of the monitoring plugin and point the bridge 
 
 #### Observe 
 
-**Figure 2.** Files used to observe information in the store. 
-
 <img width="2544" alt="OBSERVE" src="https://github.com/zhuje/openshift-wiki/assets/59589720/cc3936a0-1c09-4763-9483-2d9c174ecd4d">
 
-1) Observe the store by using observe.getIn[<path-to-value>]. The <path-to-value> is drilling into an object to extract a specific value in this case `observe.getIn[['queryBrowser', 'queries', index, 'isEnabled']` means we're drilling into this object `queryBrowser: { queries: [{isEnabled: boolean}] }` to get the boolean value.  
+**Figure 2.** Files used to observe information in the store. 
+
+1) Observe the store by using observe.getIn[<path-to-value>]. The <path-to-value> is drilling into an object to extract a specific value in this case `observe.getIn[['queryBrowser', 'queries', index, 'isEnabled']]` means we're drilling into this object `queryBrowser: { queries: [{isEnabled: boolean}] }` to get the boolean value.  
 2) This is the object in the store we're observing. 
