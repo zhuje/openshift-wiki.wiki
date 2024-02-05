@@ -26,11 +26,11 @@ Alternatively, use a docker image of the monitoring plugin and point the bridge 
 
 #### Dispatch 
 <img width="2243" alt="DISPATCH" src="https://github.com/zhuje/openshift-wiki/assets/59589720/b89fae60-06e3-4021-b080-d631f26a3fb7">
-Figure 1. Files used to dispatch/update information in the store.  
-- 1. Initiate dispatch from component. The component is manipulating an array so we need to pass the `index` to specify which index to update. 
-- 2. This is the file that declares available actions. 
-- 3. The definition of the action. 
-- 4. The store that holds the 'queryBrowser' global state. The 'queryBrowser' object doesn't have a strictly defined model/schema so you can dynamically add more attributes. That's why you don't see the the attributes 'isEnabled' and 'isExpanded' listed in the default 'queryBrowser' object. 
+**Figure 1.** Files used to dispatch/update information in the store.  
+* 1. Initiate dispatch from component. The component is manipulating an array so we need to pass the `index` to specify which index to update. 
+* 2. This is the file that declares available actions. 
+* 3. The definition of the action. 
+* 4. The store that holds the 'queryBrowser' global state. The 'queryBrowser' object doesn't have a strictly defined model/schema so you can dynamically add more attributes. That's why you don't see the the attributes 'isEnabled' and 'isExpanded' listed in the default 'queryBrowser' object. 
 
 #### Observe 
 <img width="2243" alt="OBSERVE" src="https://github.com/zhuje/openshift-wiki/assets/59589720/12f4e63f-9d83-46cf-9dc4-be21e7a91df9">
