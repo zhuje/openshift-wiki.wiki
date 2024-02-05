@@ -12,7 +12,10 @@ password: password
 [https://github.com/perses/perses](https://github.com/perses/perses)
 
 ### Presentation at PromCon 2023
+Version 1 
 [https://youtu.be/pKYhMTJgJUU?t=2729](https://youtu.be/pKYhMTJgJUU?t=2729)
+Version 2 
+[https://www.youtube.com/watch?v=7G_0TCrcVyg](https://www.youtube.com/watch?v=7G_0TCrcVyg)
 
 ### Red Hat Dev Nation 2024 Updates with Vanessa Martini and Augustin Husson 
 [https://www.youtube.com/watch?v=KeOzuuQrG50](https://www.youtube.com/watch?v=KeOzuuQrG50)
