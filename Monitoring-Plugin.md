@@ -26,7 +26,9 @@ Alternatively, use a docker image of the monitoring plugin and point the bridge 
 
 #### Dispatch 
 <img width="2243" alt="DISPATCH" src="https://github.com/zhuje/openshift-wiki/assets/59589720/b89fae60-06e3-4021-b080-d631f26a3fb7">
+
 **Figure 1.** Files used to dispatch/update information in the store.  
+
 * 1. Initiate dispatch from component. The component is manipulating an array so we need to pass the `index` to specify which index to update. 
 * 2. This is the file that declares available actions. 
 * 3. The definition of the action. 
