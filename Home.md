@@ -20,6 +20,22 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 Installs UI plugins for the user. 
 [https://github.com/jgbernalp/observability-ui-operator/](https://github.com/jgbernalp/observability-ui-operator/). 
 
+# Planning Resources
+ 
+**Feature Planning - Observability UI - Summary Doc** 
+[https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f](https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f)
+
+**Roadmap 2024**
+[https://docs.google.com/presentation/d/1ZkF7aFqc83xjc5rQsOHJgak23p6nTki1aaMFIWLYY7s/edit#slide=id.g2538057731a_11_0](https://docs.google.com/presentation/d/1ZkF7aFqc83xjc5rQsOHJgak23p6nTki1aaMFIWLYY7s/edit#slide=id.g2538057731a_11_0)
+
+**Roadmap 2023** 
+[https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0](https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0)
+
+**Observability Analytics/UI Features 2024 & Beyond**
+[https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
+- This is prioritization for issues by Critical, Major, Normal 
+
+
 
 # Product Sense (OpenShift User Analytics) 
 * must be subscribed to Google Group > [Telesense](https://groups.google.com/a/redhat.com/g/telesense-users)  
@@ -84,19 +100,4 @@ x.y.z = major.minor.patch
 # EPIC Project (Engineering Promotion Improvement Champion)
 Engineering Promotion Framework
 [https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY](https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY)
-
-# Planning Resources
- 
-**Feature Planning - Observability UI - Summary Doc** 
-[https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f](https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f)
-
-**Roadmap 2024**
-[https://docs.google.com/presentation/d/1ZkF7aFqc83xjc5rQsOHJgak23p6nTki1aaMFIWLYY7s/edit#slide=id.g2538057731a_11_0](https://docs.google.com/presentation/d/1ZkF7aFqc83xjc5rQsOHJgak23p6nTki1aaMFIWLYY7s/edit#slide=id.g2538057731a_11_0)
-
-**Roadmap 2023** 
-[https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0](https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0)
-
-**Observability Analytics/UI Features 2024 & Beyond**
-[https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
-- This is prioritization for issues by Critical, Major, Normal 
 
