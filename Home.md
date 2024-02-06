@@ -86,6 +86,9 @@ Engineering Promotion Framework
 [https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY](https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY)
 
 # Planning Resources 
+Feature Planning - Observability UI - Summary Doc 
+[https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f](https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f)
+
 **Observability Analytics/UI Features 2024 & Beyond **
 [https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
 - This is prioritization for issues by Critical, Major, Normal 
