@@ -25,6 +25,9 @@ Installs UI plugins for the user.
 [https://github.com/jgbernalp/observability-ui-operator/](https://github.com/jgbernalp/observability-ui-operator/). 
 
 # Planning Resources
+
+**Story Points**
+[https://docs.google.com/document/d/1V3lePm3rGr0FjRGshB0S7B8YhpVtKZ2Z2qqWdzJFaao/edit#heading=h.n5yhxbfeqy20](https://docs.google.com/document/d/1V3lePm3rGr0FjRGshB0S7B8YhpVtKZ2Z2qqWdzJFaao/edit#heading=h.n5yhxbfeqy20)
  
 **Feature Planning - Observability UI - Summary Doc** 
 [https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f](https://docs.google.com/document/d/1KsF-GqJH-KVCATQD-LdPo5rXP6ZHLG_d9WKu13Pg6lQ/edit#heading=h.scbhetwn7w2f)
