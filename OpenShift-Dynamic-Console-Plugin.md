@@ -1,6 +1,17 @@
 Console Extensions are plugins that allow you to inject additional functionality into existing applications. 
 
-# Instructions -- Creating an ActionService and ActionServiceProvider 
+# Example 1 Creating a new Page in a Console plugin
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/c1e73545-7fc2-44c3-97a8-77f6a24ca74c)
+
+1. `console-extensions.json`
+    - [[console.navigation/href](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref) > href : an `href` is html element; its a link you can click on. This creates the ‘Observe > Perses Dashboard’ button you see in the picture below
+    - [[console.page/route](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute) : uses <React.BrowerRouter> and <React.Route> to create paths within our application to different pages `localhost:9000/perses-dashboards`
+2. Component contains the `hello world` you’ll see when you click the href ‘Observe > Perses Dashboards’ and it leads you to the path `localhost:9000/perses-dashboards`
+3. Expose the Module : The module refers to step #2 in the screenshot above; its the component we want to render. The plugin is by default private, you need to expose the module to make it public. Once it's exposed the OpenShift console can hook into this component and rendering it in the console. I'm not sure of the actual mechanism of how the exposed modules are detected...there might be some operator that watches for exposed modules once a plugin is deployed on the cluster. 
+
+![image](https://github.com/zhuje/openshift-wiki/assets/59589720/9a9fc2df-b14b-4bc1-b4b1-df40abe7a532)
+
+# Example 2 -- Creating an ActionService and ActionServiceProvider 
 <img width="504" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1d4e5031-f097-497d-b9dd-c2885a94015d">
 
 An ActionServiceProvider lives in the component where you want to render the action. ActionService lives in the component that contains the logic you want to give to the ActionServiceProvider. 
@@ -124,13 +135,3 @@ https://github.com/openshift/console/blob/master/frontend/packages/console-dynam
 
 https://github.com/openshift/console/tree/8bde63cc9377ea70c55eae14d60313ef6ff191b2/dynamic-demo-plugin
 
-# Example 2 of Setting up a Console Extension Provider 
-![image](https://github.com/zhuje/openshift-wiki/assets/59589720/c1e73545-7fc2-44c3-97a8-77f6a24ca74c)
-
-1. `console-extensions.json`
-    - [[console.navigation/href](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolenavigationhref) > href : an `href` is html element; its a link you can click on. This creates the ‘Observe > Perses Dashboard’ button you see in the picture below
-    - [[console.page/route](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute)](https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/docs/console-extensions.md#consolepageroute) : uses <React.BrowerRouter> and <React.Route> to create paths within our application to different pages `localhost:9000/perses-dashboards`
-2. Component contains the `hello world` you’ll see when you click the href ‘Observe > Perses Dashboards’ and it leads you to the path `localhost:9000/perses-dashboards`
-3. Expose the Module : The module refers to step #2 in the screenshot above; its the component we want to render. The plugin is by default private, you need to expose the module to make it public. Once it's exposed the OpenShift console can hook into this component and rendering it in the console. I'm not sure of the actual mechanism of how the exposed modules are detected...there might be some operator that watches for exposed modules once a plugin is deployed on the cluster. 
-
-![image](https://github.com/zhuje/openshift-wiki/assets/59589720/9a9fc2df-b14b-4bc1-b4b1-df40abe7a532)
