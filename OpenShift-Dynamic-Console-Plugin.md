@@ -17,7 +17,7 @@ Console Extensions are plugins that allow you to inject additional functionality
 An ActionServiceProvider lives in the component where you want to render the action. ActionService lives in the component that contains the logic you want to give to the ActionServiceProvider. 
 For example, Lightspeed is an AI extension. LightSpeed is the ActionService which will allow other applications to hook into its AI services. In openshift/monitoring-plugin we want to render a input that will allow users to chat with Lightspeed AI to diagnose their observability issues. 
 
-## Creating a ActionService 
+### Creating a ActionService 
 <img width="2250" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1fd87266-e24d-4336-be5b-7ad80ab4f8c1">
 
 _**Figure 1.**_ This is an screenshot of the 3 steps that need to be taken to create an extension. The ActionService creates 
@@ -114,11 +114,11 @@ In the example below, look at "LogActionsProvider": "./hooks/useLogActionsExtens
     ```
     
 
-## Creating a ActionServiceProvider 
+### Creating a ActionServiceProvider 
 
 The ActionServiceProvider is able to hook into an ActionService and provide a service to the calling component.  
 
-### Example of consuming an ActionProvider 
+#### Example of consuming an ActionProvider 
 
 <img width="900" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/09b22863-8c61-4dc7-bca5-7b6acf7b83f6">
 
