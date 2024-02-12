@@ -1,11 +1,15 @@
 Console Extensions are plugins that allow you to inject additional functionality into existing applications. 
 
-# Instructions
+# Instructions -- Creating an ActionService and ActionServiceProvider 
+<img width="504" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1d4e5031-f097-497d-b9dd-c2885a94015d">
 
-## Setting Up the ‘Provider’
+An ActionServiceProvider lives in the component where you want to render the action. ActionService lives in the component that contains the logic you want to give to the ActionServiceProvider. 
+For example, Lightspeed is an AI extension. LightSpeed is the ActionService which will allow other applications to hook into its AI services. In openshift/monitoring-plugin we want to render a input that will allow users to chat with Lightspeed AI to diagnose their observability issues. 
+
+## Creating a ActionService 
 <img width="2250" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/1fd87266-e24d-4336-be5b-7ad80ab4f8c1">
 
-_**Figure 1.**_ Shows the ‘provider’  which creates the functionality that will be consumed. This is an screenshot of the 3 steps that need to be taken to create an extension. 
+_**Figure 1.**_ This is an screenshot of the 3 steps that need to be taken to create an extension. The ActionService creates 
 
 <b>1. Create a `console-extensions.json` file that declares all the available extensions/plugins in your provider.</b> <br>
 You must name this file `console-extensions.json` … there is probably some operator that collects these files in a store. Later, a consumer can use this extension by accessing the store of extensions: `useResolvedExtentsion(isFooTypeExtension)`. https://github.com/openshift/console/blob/8bde63cc9377ea70c55eae14d60313ef6ff191b2/frontend/packages/console-dynamic-plugin-sdk/src/api/useResolvedExtensions.ts#L8
@@ -99,9 +103,9 @@ In the example below, look at "LogActionsProvider": "./hooks/useLogActionsExtens
     ```
     
 
-## Setting Up the ‘Consumer’
+## Creating a ActionServiceProvider 
 
-The ‘consumer’ is the application that will receive the plugin. 
+The ActionServiceProvider is able to hook into an ActionService and provide a service to the calling component.  
 
 ### Example of consuming an ActionProvider 
 
