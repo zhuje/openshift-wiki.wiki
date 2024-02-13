@@ -26,6 +26,10 @@ Installs UI plugins for the user.
 
 # Planning Resources
 
+**Observability Analytics/UI Features 2024 & Beyond**
+[https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
+- This is prioritization for issues by Critical, Major, Normal 
+
 **Story Points**
 [https://docs.google.com/document/d/1V3lePm3rGr0FjRGshB0S7B8YhpVtKZ2Z2qqWdzJFaao/edit#heading=h.n5yhxbfeqy20](https://docs.google.com/document/d/1V3lePm3rGr0FjRGshB0S7B8YhpVtKZ2Z2qqWdzJFaao/edit#heading=h.n5yhxbfeqy20)
  
@@ -37,11 +41,6 @@ Installs UI plugins for the user.
 
 **Roadmap 2023** 
 [https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0](https://docs.google.com/presentation/d/1hN6VUTUTCrOXphztTGQA0piQfYzGmDwvXTykq8QsyCw/edit#slide=id.g257fe7152de_0_0)
-
-**Observability Analytics/UI Features 2024 & Beyond**
-[https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304](https://docs.google.com/spreadsheets/d/1sVeK54kMDH6TIQ6KyMVP1zAN6McrAZ63fi_ESbuSi5Y/edit#gid=972542304)
-- This is prioritization for issues by Critical, Major, Normal 
-
 
 
 # Product Sense (OpenShift User Analytics) 
