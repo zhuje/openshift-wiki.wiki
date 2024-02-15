@@ -1,5 +1,8 @@
 Console Extensions are plugins that allow you to inject additional functionality into existing applications. 
 
+# Demo 
+[https://github.com/openshift/console/blob/master/dynamic-demo-plugin/README.md](https://github.com/openshift/console/blob/master/dynamic-demo-plugin/README.md)
+
 # Example 1 Creating a new Page in a Console plugin
 ![image](https://github.com/zhuje/openshift-wiki/assets/59589720/c1e73545-7fc2-44c3-97a8-77f6a24ca74c)
 
