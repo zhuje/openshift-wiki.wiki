@@ -13,8 +13,8 @@ Download the translated strings and merge them into our plugin codebase
 Create a follow-up task after step 4 is completed by the i18n team
 
 we'll need the following credentials to upload translations:
+- [https://eu.phrase.com/idm-ui/signin](https://eu.phrase.com/idm-ui/signin)
 
-[https://eu.phrase.com/idm-ui/signin](https://eu.phrase.com/idm-ui/signin)
 </br>
 A dedicated username + password has been assigned to the UI Team. See email from 
 Feb 21, 2024
