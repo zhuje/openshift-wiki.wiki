@@ -15,4 +15,5 @@ Create a follow-up task after step 4 is completed by the i18n team
 we'll need the following credentials to upload translations:
 
 [https://eu.phrase.com/idm-ui/signin](https://eu.phrase.com/idm-ui/signin)
-username + password needed 
+</br>
+A dedicated username + password has been assigned to the UI Team.
