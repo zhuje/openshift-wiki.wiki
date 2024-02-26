@@ -16,4 +16,8 @@ we'll need the following credentials to upload translations:
 
 [https://eu.phrase.com/idm-ui/signin](https://eu.phrase.com/idm-ui/signin)
 </br>
-A dedicated username + password has been assigned to the UI Team.
+A dedicated username + password has been assigned to the UI Team. See email from 
+Feb 21, 2024
+
+ 
+
