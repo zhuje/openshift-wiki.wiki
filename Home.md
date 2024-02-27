@@ -8,6 +8,9 @@ This wiki holds information about OpenShift/Kubernetes with specific references 
 ### Onboarding Buddy Checklist 
 [https://docs.google.com/presentation/d/1tD2z1wxfJhLc7eQqBfvp7j_Rk_kY8YDwOOwietwRpHQ/edit#slide=id.g5b6a81a262_1_0](https://docs.google.com/presentation/d/1tD2z1wxfJhLc7eQqBfvp7j_Rk_kY8YDwOOwietwRpHQ/edit#slide=id.g5b6a81a262_1_0)
 
+### Onboarding Next Steps 
+[https://docs.google.com/document/d/14pE0fYFFaiSQ4kyoEn4mZQqoOsb_-B1ANCw_JCnQWq4/edit](https://docs.google.com/document/d/14pE0fYFFaiSQ4kyoEn4mZQqoOsb_-B1ANCw_JCnQWq4/edit)
+
 
 # OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
