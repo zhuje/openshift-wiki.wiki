@@ -42,6 +42,13 @@ $ git log
 _Source_: <br/>
 [https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork#syncing-a-fork-branch-from-the-command-line)
 
+### Reset origin to new repo 
+```
+git remote set-url origin git://new.url.here
+```
+_Source_: <br/>
+[https://stackoverflow.com/a/16330439/13661104](https://stackoverflow.com/a/16330439/13661104)
+
 ### GPG 
 [https://github.com/AICoE/workshop-intern-bootcamp-git/blob/main/0-set-up.md#step-07-configure-commit-signature-with-github-if-not-already-configured](https://github.com/AICoE/workshop-intern-bootcamp-git/blob/main/0-set-up.md#step-07-configure-commit-signature-with-github-if-not-already-configured)
 
