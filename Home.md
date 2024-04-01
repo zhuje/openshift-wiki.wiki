@@ -114,3 +114,5 @@ x.y.z = major.minor.patch
 Engineering Promotion Framework
 [https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY](https://drive.google.com/drive/u/0/folders/1FwGbjS_eMz6IdwMAVROETuII6hEW4bQY)
 
+# Security Basics 
+[https://thecopenhagenbook.com/mfa](https://thecopenhagenbook.com/mfa)
