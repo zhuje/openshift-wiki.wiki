@@ -110,8 +110,7 @@ Quarterly Business Review for the OpenShift Observability group. These provide a
 x.y.z = major.minor.patch
 
 # Agile Practices for Observability 
-[https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8]
-(https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8)
+[https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8](https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8)
 
 # EPIC Project (Engineering Promotion Improvement Champion)
 Engineering Promotion Framework
