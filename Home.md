@@ -106,9 +106,12 @@ Quarterly Business Review for the OpenShift Observability group. These provide a
 ### Schedule of OpenShift Container Platform release dates: 
 [https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0](https://docs.google.com/spreadsheets/d/19bRYespPb-AvclkwkoizmJ6NZ54p9iFRn6DGD8Ugv2c/edit#gid=0)
 
+# Agile Practices for Observability 
+[https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8]
+(https://docs.google.com/presentation/d/1RkbWh3NKaCqJUT9zmjASAOZFH_C2TqzYYnVbKORMI5s/edit#slide=id.g1a091d56492_1_8)
+
 ### Release Terminology
 x.y.z = major.minor.patch
-
 
 # EPIC Project (Engineering Promotion Improvement Champion)
 Engineering Promotion Framework
