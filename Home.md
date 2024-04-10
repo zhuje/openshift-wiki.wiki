@@ -23,6 +23,14 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 * *Plugin is still in progress 
 * **Must be signed in to Red Hat VPN 
 
+April 10, 2024 Local Development for multiple plugins --- Ports: 
+console: 9000 <br/>
+monitoring: 9001 <br/>
+logging: 9002 <br/>
+distributed tracing: 9003 <br/>
+dashboards: 9004 <br/>
+troubleshooting: 9005 <br/>
+
 ### Quay.io 
 [https://quay.io/openshift-observability-ui](https://quay.io/openshift-observability-ui)
 
