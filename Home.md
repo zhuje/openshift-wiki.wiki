@@ -23,7 +23,7 @@ Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
 * *Plugin is still in progress 
 * **Must be signed in to Red Hat VPN 
 
-April 10, 2024 Local Development for multiple plugins --- Ports: 
+<b> April 10, 2024 Local Development for multiple plugins --- Ports: </b> <br/>
 console: 9000 <br/>
 monitoring: 9001 <br/>
 logging: 9002 <br/>
