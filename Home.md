@@ -11,6 +11,16 @@ This wiki holds information about OpenShift/Kubernetes with specific references 
 ### Onboarding Next Steps 
 [https://docs.google.com/document/d/14pE0fYFFaiSQ4kyoEn4mZQqoOsb_-B1ANCw_JCnQWq4/edit](https://docs.google.com/document/d/14pE0fYFFaiSQ4kyoEn4mZQqoOsb_-B1ANCw_JCnQWq4/edit)
 
+# Console Plugin SDK
+### SDK 
+[https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/README.md]
+(https://github.com/openshift/console/blob/master/frontend/packages/console-dynamic-plugin-sdk/README.md)
+
+### Enhancement - Proxy 
+[https://github.com/openshift/enhancements/blob/master/enhancements/console/dynamic-plugins.md](https://github.com/openshift/enhancements/blob/master/enhancements/console/dynamic-plugins.md)
+<img width="793" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/5f3f8719-b190-401b-8d9a-ed6678e56ded">
+
+
 
 # OpenShift Observability UI Plugins 
 Dynamic Plugin | Associated Operator   | git repo(Link) | wiki | prow config**
