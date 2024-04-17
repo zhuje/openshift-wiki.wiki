@@ -139,3 +139,6 @@ Engineering Promotion Framework
 
 # Security Basics 
 [https://thecopenhagenbook.com/mfa](https://thecopenhagenbook.com/mfa)
+
+### Health Assessment 
+[https://docs.google.com/spreadsheets/d/1XrtHJJIxmZKdrW-5ut1KSDE2eOTiHcUJcAplhG_dSwA/edit#gid=1048092489](https://docs.google.com/spreadsheets/d/1XrtHJJIxmZKdrW-5ut1KSDE2eOTiHcUJcAplhG_dSwA/edit#gid=1048092489)
