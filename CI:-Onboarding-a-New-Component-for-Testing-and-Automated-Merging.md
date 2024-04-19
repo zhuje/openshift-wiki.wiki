@@ -4,5 +4,5 @@
 * NOTE: this deck predates openshift/release MakeFile 
 
 # Userful Links 
-Useful links to build farm clusters, hosted services, CI APIs and human contacts.</br>
 [https://docs.ci.openshift.org/docs/getting-started/useful-links/](https://docs.ci.openshift.org/docs/getting-started/useful-links/)
+Useful links to build farm clusters, hosted services, CI APIs and human contacts.
