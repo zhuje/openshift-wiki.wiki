@@ -1,3 +1,4 @@
 # Logging's CI & Release Mangment Deck 
 [https://docs.google.com/presentation/d/1JMUse-Yo83aWg0HtHgxtf95qwbvbh6jv2C6VIyLyCyE/edit#slide=id.g547716335e_0_260](https://docs.google.com/presentation/d/1JMUse-Yo83aWg0HtHgxtf95qwbvbh6jv2C6VIyLyCyE/edit#slide=id.g547716335e_0_260)
-*NOTE: this deck predates openshift/release MakeFile 
+
+* NOTE: this deck predates openshift/release MakeFile 
