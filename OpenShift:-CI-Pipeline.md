@@ -1,5 +1,7 @@
+## Documentation
 https://docs.ci.openshift.org/docs/how-tos/onboarding-a-new-component/
 
+# Notes 
 Onboarding a new component for automated testing and merging
 1. Prow Configurations 
  - See configs for openshift/release : https://github.com/openshift/release/pull/51065
