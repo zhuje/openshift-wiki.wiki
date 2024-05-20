@@ -14,3 +14,4 @@ open http://gitlab.cee.redhat.com:$USERNAME/products.git
 # Clone your remote repo
 git clone git@gitlab.cee.redhat.com:$USERNAME/products.git
 cd products
+```
