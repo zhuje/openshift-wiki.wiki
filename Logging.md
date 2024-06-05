@@ -55,5 +55,7 @@ $ docker-compose -f hack/docker-compose/docker-compose.test.yml up
      - point your browser at `http://localhost:9000` to see OpenShift and logging-view-plugin running locally 
      - <img width="1440" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/bf24bf34-b4cd-477e-8f92-ccbb410204a6">
 
- 
+ ### Historical Context 
+Slack: https://redhat-internal.slack.com/archives/C03EPFR2BAR/p1690524232474499?thread_ts=1690514957.245309&cid=C03EPFR2BAR
+PR: https://github.com/openshift/logging-view-plugin/pull/129
 
