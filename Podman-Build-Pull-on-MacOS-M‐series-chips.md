@@ -12,6 +12,8 @@ Peter - (https://redhat-internal.slack.com/archives/D06HXJALYTA/p172434266860593
 - Peter's ARM mac Notes: 
 https://docs.google.com/document/d/1KAibZZ4M4OtJ9Wgb-PJWcdmXLGiRzpVUxEss7dYZlxE/edit
 - Docker Page about Multi-platform images: https://docs.docker.com/build/building/multi-platform/
+<img width="642" alt="image" src="https://github.com/user-attachments/assets/c0718074-28c4-4c96-8afb-057c566cbf56">
+
 
 ### JZ Notes 
 - M-series Mac = arm64 
