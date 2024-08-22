@@ -20,4 +20,7 @@ https://docs.google.com/document/d/1KAibZZ4M4OtJ9Wgb-PJWcdmXLGiRzpVUxEss7dYZlxE/
 - OpenShift + cluster = amd64 
 --- 
 If you build an image to be deployed on a cluster with OpenShift, we need to pass Podman the flag `--platform-linux/amd64` to build our image for a Linux CPU architecture (amd64). 
+--- 
+### images built for arm vs x86
+<img width="772" alt="image" src="https://github.com/user-attachments/assets/660dd2f5-b3ae-4c3c-a300-b8b57911185b">
 
