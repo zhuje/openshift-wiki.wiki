@@ -9,8 +9,9 @@ That fine if you are about to run the image on your machine, but none of the clu
 Peter - (https://redhat-internal.slack.com/archives/D06HXJALYTA/p1724342668605939)
 
 # Additional Resources 
-ARM mac Notes: 
+- Peter's ARM mac Notes: 
 https://docs.google.com/document/d/1KAibZZ4M4OtJ9Wgb-PJWcdmXLGiRzpVUxEss7dYZlxE/edit
+- Docker Page about Multi-platform images: https://docs.docker.com/build/building/multi-platform/
 
 ### JZ Notes 
 - M-series Mac = arm64 
