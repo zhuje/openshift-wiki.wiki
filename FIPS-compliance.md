@@ -1,6 +1,9 @@
 ### Offical Docs 
 https://docs.google.com/document/d/1CTpSwITQfOgoOTlPITZNJZy0ltYz60hxkmWsLemCqw0/edit#heading=h.9fkl85d6p0c5
 
+### Related OU PR 
+https://issues.redhat.com/browse/OU-446
+
 ### Objective 
 FIPS compliance is a government standard (Advance Encryption Standard) that must be met any library that is imported in our application. Common libraries that do NOT meet this standard is:
 - `x/cyrpto` for golang
