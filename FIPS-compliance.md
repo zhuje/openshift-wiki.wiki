@@ -1,6 +1,10 @@
 ### Offical Docs 
 https://docs.google.com/document/d/1CTpSwITQfOgoOTlPITZNJZy0ltYz60hxkmWsLemCqw0/edit#heading=h.9fkl85d6p0c5
 
+- https://docs.google.com/presentation/d/1o3IowxHX6BsnxGkIInaQ0lBgnn_K5Ex8jxwCYCeNsqs/edit#slide=id.g2679cb578c3_0_3
+
+- https://github.com/golang-fips/go/issues/221 
+
 ### Related OU PR 
 https://issues.redhat.com/browse/OU-446
 
