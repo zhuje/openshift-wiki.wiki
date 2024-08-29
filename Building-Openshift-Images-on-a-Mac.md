@@ -1,3 +1,4 @@
+
 ## Notes on Building Images on a Mac 
 https://docs.google.com/document/d/1KAibZZ4M4OtJ9Wgb-PJWcdmXLGiRzpVUxEss7dYZlxE/edit
 
@@ -11,6 +12,7 @@ You need to build the `dist` files locally -- this is all contains all the javas
 - the dist files in this case are in `web` so COPY web/ web/ will copy the executable web/dist into our image 
 
 ```
+# openshift/monitoring-plugin > Dockerfile.local
 FROM registry.redhat.io/ubi9/nodejs-20-minimal:1-51 AS web-builder
 
 WORKDIR /opt/app-root
