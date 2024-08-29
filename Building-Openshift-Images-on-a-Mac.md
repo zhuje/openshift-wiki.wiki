@@ -9,7 +9,7 @@ You need to build the `dist` files locally -- this is all contains all the javas
 - comment out `RUN npm install --global yarn`
 - comment out `RUN make install-frontend`
 - comment out `RUN make build-frontend`
-- the dist files in this case are in `web` so COPY web/ web/ will copy the executable web/dist into our image 
+- the dist files in this case are in `web` so `COPY web/ web/` will copy the executable web/dist into our image 
 
 ```
 # openshift/monitoring-plugin > Dockerfile.local
