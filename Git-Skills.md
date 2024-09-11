@@ -68,3 +68,7 @@ https://docs.github.com/en/codespaces/the-githubdev-web-based-editor
 
 <img width="2560" alt="image" src="https://github.com/zhuje/openshift-wiki/assets/59589720/b76efd07-79f5-44fb-ab77-fb007a0232e6">
 
+--- 
+### Git Rebase 
+https://docs.google.com/document/d/1QzVjhJvBohDoR3Uj4PonT_c-Y31P4wgK3VdyWBSvr0Q/edit
+
