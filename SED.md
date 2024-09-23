@@ -13,7 +13,9 @@
 ---
 ### Append 
 
-<b> Append at the end of the file is usually done but `echo` but it can also be done with `sed`. </b> </br>
+<b> Append at the end of the file is usually done but `echo` but it can also be done with `sed`. </b> 
+</br>
+
 `$ echo "This is last line" >>file`
 
 `sed -i -e '$a\'$'\n''This line was appended at the end.' test.txt`
