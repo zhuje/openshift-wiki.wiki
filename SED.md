@@ -18,6 +18,8 @@
 
 `$ echo "This is last line" >>file`
 
+<b> OR </b> 
+
 `sed -i -e '$a\'$'\n''This line was appended at the end.' test.txt`
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/185f4785-0a1b-4bb6-9358-1cc82ec58a13">
 [https://stackoverflow.com/questions/61144810/how-to-append-a-line-at-the-end-of-the-file-using-sed](https://stackoverflow.com/questions/61144810/how-to-append-a-line-at-the-end-of-the-file-using-sed)
