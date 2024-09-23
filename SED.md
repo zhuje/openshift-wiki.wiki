@@ -34,3 +34,11 @@
 <img width="780" alt="image" src="https://github.com/user-attachments/assets/ed467120-e36c-464b-a69f-6477a5635784">
 
 [https://askubuntu.com/questions/1139756/add-pound-sign-at-begining-of-the-line-matching-search-string-file-path](https://askubuntu.com/questions/1139756/add-pound-sign-at-begining-of-the-line-matching-search-string-file-path)
+
+
+### Uncomment line 
+`sed '/bean/s/^# *//' file.txt`
+<img width="805" alt="image" src="https://github.com/user-attachments/assets/2dc3e9c0-0d80-40fc-9864-a45a50737b38">
+
+
+[https://stackoverflow.com/questions/22119407/how-to-find-a-pattern-in-file-entry-remove-leading-hash-and-redirect-all-entrie](https://stackoverflow.com/questions/22119407/how-to-find-a-pattern-in-file-entry-remove-leading-hash-and-redirect-all-entrie)
