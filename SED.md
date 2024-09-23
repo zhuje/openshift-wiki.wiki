@@ -26,3 +26,11 @@
 `sed -i -e '$a\'$'\n''This line was appended at the end.' test.txt`
 <img width="787" alt="image" src="https://github.com/user-attachments/assets/185f4785-0a1b-4bb6-9358-1cc82ec58a13">
 [https://stackoverflow.com/questions/61144810/how-to-append-a-line-at-the-end-of-the-file-using-sed](https://stackoverflow.com/questions/61144810/how-to-append-a-line-at-the-end-of-the-file-using-sed)
+
+
+--- 
+### Comment out a line 
+`sed -i '\%foo-keyword% s/^/#/' file`
+<img width="780" alt="image" src="https://github.com/user-attachments/assets/ed467120-e36c-464b-a69f-6477a5635784">
+
+[https://askubuntu.com/questions/1139756/add-pound-sign-at-begining-of-the-line-matching-search-string-file-path](https://askubuntu.com/questions/1139756/add-pound-sign-at-begining-of-the-line-matching-search-string-file-path)
