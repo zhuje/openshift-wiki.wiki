@@ -88,3 +88,48 @@ func main(){
     init.AddPtr() // init = 1 
 }
 ```
+---
+## Implement TLS in GoLang 
+https://medium.com/@harsha.senarath/how-to-implement-tls-ft-golang-40b380aae288
+
+CA = Certificate Authority
+TLS = Transport Layer Security 
+
+
+The following is how to create a self-signed certificate to test TLS (transport layer security) encryption in a GoLang application. 
+
+1. Download `openssl`
+2. Run the command below which will generate `ca.crt` and `ca.key`
+```
+openssl req -new -newkey rsa:2048 -keyout ca.key -x509 -sha256 -days 365 -out ca.crt
+```
+3. Create the server configuration file called `server.cnf`
+```
+[req]
+default_md = sha256
+prompt = no
+req_extensions = v3_ext
+distinguished_name = req_distinguished_name
+
+[req_distinguished_name]
+CN = localhost
+
+[v3_ext]
+keyUsage = critical,digitalSignature,keyEncipherment
+extendedKeyUsage = critical,serverAuth,clientAuth
+subjectAltName = DNS:localhost
+```
+4. Generate the private key for the server
+```
+openssl genrsa -out server.key 2048
+```
+5. Create a Certificate Signing Request 
+```
+openssl req -new -key server.key -out server.csr -config server.cnf
+```
+6. Create the certificate for the server signed with our self-signed CA. This generate a file called `server.crt`
+```
+penssl x509 -req -in server.csr -CA ca.crt -CAkey ca.key \
+  -CAcreateserial -out server.crt -days 365 -sha256 -extfile server.cnf -extensions v3_ext
+```
+You'll be asked to re-enter your password from Step 2 when you generate a new key. Once you enter it, you'll generate another file called `ca.srl` which keeps track of the next available serial number for the CA 
