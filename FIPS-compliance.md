@@ -21,3 +21,12 @@ https://github.com/openshift/release/blob/master/ci-operator/config/openshift/ce
 
 ### How it works 
 - Node, Operator, Images must all work with the same version of operating system (currently RHEL 9 is the standard, as of August 26 2024). 
+
+
+### Other Resources
+https://docs.google.com/document/d/1CTpSwITQfOgoOTlPITZNJZy0ltYz60hxkmWsLemCqw0/edit?tab=t.0#heading=h.9fkl85d6p0c5
+https://docs.google.com/document/d/1xqlMDSxT5VPT0JNzjkFSzszS_gk8O8aEbcpe_fEg540/edit?tab=t.0#heading=h.ncf7t4l1lmqq
+https://docs.google.com/document/d/1EMXp9jCy17_6-Iqsn3z12I7YlT2YFIvQ8seaBkdfeDs/edit?tab=t.0
+https://docs.google.com/presentation/d/1o3IowxHX6BsnxGkIInaQ0lBgnn_K5Ex8jxwCYCeNsqs/edit#slide=id.g25069596393_0_13
+https://docs.google.com/presentation/d/1kTagP3XZkuIzgdvEyIaAipeq6oNHUCUBjHhbAJJvDus/edit#slide=id.g1ef8d9dec51_0_1954
+
